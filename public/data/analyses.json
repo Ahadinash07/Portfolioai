@@ -1,0 +1,461 @@
+{
+  "analyses": [
+    {
+      "id": "a1",
+      "resumeId": "r1",
+      "userId": "u1",
+      "analyzedAt": "2024-01-20T10:30:00.000Z",
+      "overallScore": 78,
+      "atsScore": 75,
+      "sections": {
+        "formatting": {
+          "score": 90,
+          "feedback": "Clean format with all contact details"
+        },
+        "skills": {
+          "score": 80,
+          "feedback": "Good technical skills portfolio"
+        },
+        "experience": {
+          "score": 75,
+          "feedback": "Add more quantifiable achievements"
+        },
+        "education": {
+          "score": 70,
+          "feedback": "Consider adding GPA or relevant coursework"
+        },
+        "projects": {
+          "score": 85,
+          "feedback": "Good projects with live links"
+        }
+      },
+      "strengths": [
+        "Strong React skills",
+        "Good project portfolio with live demos",
+        "Quantified achievements in experience"
+      ],
+      "weaknesses": [
+        "Missing LinkedIn profile",
+        "Could add more certifications"
+      ],
+      "suggestions": [
+        "Add percentage improvements in your work descriptions",
+        "Include LinkedIn URL and portfolio website",
+        "Add more industry keywords for ATS optimization",
+        "Consider adding AWS or cloud certifications",
+        "Tailor resume for each job application"
+      ],
+      "keywordsFound": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "MongoDB",
+        "Express",
+        "Docker",
+        "Git"
+      ],
+      "keywordsMissing": [
+        "AWS",
+        "CI/CD",
+        "PostgreSQL",
+        "GraphQL",
+        "Kubernetes"
+      ],
+      "detectedTechStack": [
+        "React",
+        "Node.js",
+        "TypeScript",
+        "MongoDB"
+      ],
+      "experienceLevel": "mid",
+      "jobRoleMatch": {
+        "Frontend Developer": 92,
+        "Full Stack Developer": 78,
+        "Backend Developer": 55,
+        "Mobile Developer": 15,
+        "DevOps Engineer": 20
+      }
+    },
+    {
+      "id": "10f9b4ee-676e-4048-b65e-3df3a4997dca",
+      "resumeId": "58b93c3d-87d4-4039-ad48-16bcd408d683",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "analyzedAt": "2026-02-21T18:14:21.612Z",
+      "overallScore": 69,
+      "atsScore": 90,
+      "sections": {
+        "formatting": {
+          "score": 80,
+          "feedback": "Contact information is complete"
+        },
+        "skills": {
+          "score": 100,
+          "feedback": "Strong technical skills portfolio"
+        },
+        "experience": {
+          "score": 0,
+          "feedback": "Add more detail to your experience section, include metrics and technologies"
+        },
+        "education": {
+          "score": 100,
+          "feedback": "Education section is well-structured"
+        },
+        "projects": {
+          "score": 80,
+          "feedback": "Impressive project portfolio with live links"
+        }
+      },
+      "strengths": [
+        "Strong technical skills portfolio",
+        "Impressive project showcase",
+        "Solid educational background",
+        "Good keyword coverage for ATS"
+      ],
+      "weaknesses": [
+        "Experience section lacks detail"
+      ],
+      "suggestions": [
+        "Add quantifiable achievements (e.g., \"Improved load time by 40%\")",
+        "Add missing keywords: React, Angular, Vue, Nuxt.js, Svelte",
+        "Tailor your resume for each job application",
+        "Keep resume to 1-2 pages maximum"
+      ],
+      "keywordsFound": [
+        "TypeScript",
+        "Next.js",
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "Websockets",
+        "Firebase",
+        "MySQL",
+        "PostgreSQL",
+        "CI/CD",
+        "Figma",
+        "Microservices",
+        "Node.js"
+      ],
+      "keywordsMissing": [
+        "React",
+        "Angular",
+        "Vue",
+        "Nuxt.js",
+        "Svelte",
+        "JavaScript",
+        "Express",
+        "NestJS",
+        "Python",
+        "Django"
+      ],
+      "detectedTechStack": [
+        "TypeScript",
+        "Next.js",
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "Websockets",
+        "Firebase",
+        "MySQL",
+        "PostgreSQL",
+        "CI/CD",
+        "Figma",
+        "Microservices",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "jobRoleMatch": {
+        "Frontend Developer": 44,
+        "Backend Developer": 11,
+        "Full Stack Developer": 57,
+        "Mobile Developer": 0,
+        "DevOps Engineer": 14
+      },
+      "extractedData": {
+        "name": "Ahadinash Khan",
+        "email": "ahadinashhamza@gmail.com",
+        "phone": "9713155281",
+        "location": "",
+        "summary": "",
+        "experience": [],
+        "education": [
+          {
+            "institution": "Master of Computer Applications",
+            "degree": "Degree",
+            "year": "2020"
+          },
+          {
+            "institution": "Scope Global Skills University, Bhopal",
+            "degree": "Degree",
+            "year": "2020"
+          },
+          {
+            "institution": "Bachelor of Science, Mathematics",
+            "degree": "Degree",
+            "year": "2020"
+          }
+        ],
+        "skills": [
+          "Frontend — JavaScript",
+          "TypeScript",
+          "React.js",
+          "Next.js",
+          "HTML",
+          "CSS",
+          "Tailwind CSS",
+          "Bootstrap",
+          "Backend — Node.js",
+          "Express.js",
+          "Websockets",
+          "Firebase",
+          "RESTful API's",
+          "Database — MongoDB",
+          "MySQL",
+          "PostgreSQL",
+          "Cloud & Tools — AWS",
+          "Git & GitHub",
+          "CI/CD",
+          "Docker.",
+          "GitHub Copilot",
+          "Figma",
+          "Microservices",
+          "Shootorder Digital Marketing Agency⁠",
+          "Node.js",
+          "and JavaScript.",
+          "Deployed apps using Docker",
+          "GitHub Actions",
+          "and AWS EC2/S3 with CI/CD pipelines.",
+          "Collaborated in Agile teams"
+        ],
+        "projects": [
+          {
+            "name": "Oasis India – Fertility & Healthcare Platform⁠",
+            "description": "",
+            "tech": []
+          },
+          {
+            "name": "12/2025 – Present",
+            "description": "• Developed a large-scale fertility healthcare website using Next.js, JavaScript, and Tailwind CSS • Built and managed multiple SEO-optimized landing pages targeting different cities to",
+            "tech": [
+              "Next.js",
+              "JavaScript",
+              "Java",
+              "Tailwind",
+              "CSS"
+            ]
+          },
+          {
+            "name": "improve local search visibility",
+            "description": "• Implemented dynamic city-based routing and content rendering in Next.js • Designed and developed doctor listing pages with detailed profiles and specialties • Integrated patient reviews and testimonials to improve credibility and user trust • Created high-converting lead generation forms with proper validation and API integration • Ensured fast page load, SSR/SSG optimization, and improved Core Web Vitals • Followed mobile-first and responsive design for all devices",
+            "tech": [
+              "Next.js",
+              "Rust"
+            ]
+          },
+          {
+            "name": "Lekhajokha - Digital Credit Tracking System",
+            "description": "",
+            "tech": []
+          },
+          {
+            "name": "Tech Stack: React.js, Node.js, Express.js, MySQL,",
+            "description": "JWT.",
+            "tech": []
+          },
+          {
+            "name": "10/2024 – 11/2025",
+            "description": "• Developed a digital ledger system for retailers to manage customer credits and payments. • Implemented JWT authentication, profile management, and transaction history tracking. • Used MySQL triggers and stored procedures for automated balance calculations. • Designed a responsive dashboard with real-time, filterable transaction insights. • Integrated SMS and email reminders via third-party APIs to enhance payment follow-ups.",
+            "tech": [
+              "Git",
+              "MySQL"
+            ]
+          },
+          {
+            "name": "TP Bazaar – E-Commerce Platform",
+            "description": "",
+            "tech": []
+          },
+          {
+            "name": "12/2023 – 12/2024",
+            "description": "",
+            "tech": []
+          },
+          {
+            "name": "Tech Stack: React, Node.js, Express.js, MySQL,",
+            "description": "",
+            "tech": []
+          },
+          {
+            "name": "RazorPay.",
+            "description": "• Built a secure e-commerce platform with product catalog, cart, checkout, and order history. • Integrated Razorpay API for real-time payment processing and confirmations. • Developed an admin dashboard for managing products, orders, inventory, and users. • Used Tailwind CSS and efficient state management for responsive and high-performance UI. • Implemented JWT auth, form validations, and role-based access control.",
+            "tech": [
+              "CSS",
+              "Tailwind"
+            ]
+          }
+        ],
+        "certifications": [],
+        "languages": []
+      }
+    },
+    {
+      "id": "9b9b4711-a8ba-4568-ae2b-fccfcd89bc49",
+      "resumeId": "12ff9705-315a-42ee-a497-7f429b4944e2",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "analyzedAt": "2026-02-22T10:26:29.360Z",
+      "overallScore": 9,
+      "atsScore": 70,
+      "sections": {
+        "formatting": {
+          "score": 80,
+          "feedback": "Contact information is complete"
+        },
+        "skills": {
+          "score": 0,
+          "feedback": "Add more relevant technical skills"
+        },
+        "experience": {
+          "score": 0,
+          "feedback": "Add more detail to your experience section, include metrics and technologies"
+        },
+        "education": {
+          "score": 0,
+          "feedback": "Enhance education section with more details"
+        },
+        "projects": {
+          "score": 0,
+          "feedback": "Add more projects with detailed tech stacks and links"
+        }
+      },
+      "strengths": [],
+      "weaknesses": [
+        "Limited technical skills listed",
+        "Needs more project demonstrations",
+        "Experience section lacks detail",
+        "Low keyword density for ATS systems"
+      ],
+      "suggestions": [
+        "Add quantifiable achievements (e.g., \"Improved load time by 40%\")",
+        "Add missing keywords: React, Angular, Vue, Next.js, Nuxt.js",
+        "Include GitHub links and live demo URLs for all projects",
+        "Expand your skills section with more relevant technologies",
+        "Tailor your resume for each job application",
+        "Keep resume to 1-2 pages maximum"
+      ],
+      "keywordsFound": [],
+      "keywordsMissing": [
+        "React",
+        "Angular",
+        "Vue",
+        "Next.js",
+        "Nuxt.js",
+        "Svelte",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Express"
+      ],
+      "detectedTechStack": [],
+      "experienceLevel": "junior",
+      "jobRoleMatch": {
+        "Frontend Developer": 0,
+        "Backend Developer": 0,
+        "Full Stack Developer": 0,
+        "Mobile Developer": 0,
+        "DevOps Engineer": 0
+      },
+      "extractedData": {
+        "name": "",
+        "email": "ahadinashhamza@gmail.com",
+        "phone": "9713155281",
+        "location": "Bhopal, MP",
+        "summary": "",
+        "experience": [],
+        "education": [],
+        "skills": [],
+        "projects": [],
+        "certifications": [],
+        "languages": []
+      }
+    },
+    {
+      "id": "275c465f-ea45-4530-b44c-07f8119b10c1",
+      "resumeId": "b014d06f-a053-45aa-8f4f-b042833f3443",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "analyzedAt": "2026-02-22T10:27:06.645Z",
+      "overallScore": 9,
+      "atsScore": 70,
+      "sections": {
+        "formatting": {
+          "score": 80,
+          "feedback": "Contact information is complete"
+        },
+        "skills": {
+          "score": 0,
+          "feedback": "Add more relevant technical skills"
+        },
+        "experience": {
+          "score": 0,
+          "feedback": "Add more detail to your experience section, include metrics and technologies"
+        },
+        "education": {
+          "score": 0,
+          "feedback": "Enhance education section with more details"
+        },
+        "projects": {
+          "score": 0,
+          "feedback": "Add more projects with detailed tech stacks and links"
+        }
+      },
+      "strengths": [],
+      "weaknesses": [
+        "Limited technical skills listed",
+        "Needs more project demonstrations",
+        "Experience section lacks detail",
+        "Low keyword density for ATS systems"
+      ],
+      "suggestions": [
+        "Add quantifiable achievements (e.g., \"Improved load time by 40%\")",
+        "Add missing keywords: React, Angular, Vue, Next.js, Nuxt.js",
+        "Include GitHub links and live demo URLs for all projects",
+        "Expand your skills section with more relevant technologies",
+        "Tailor your resume for each job application",
+        "Keep resume to 1-2 pages maximum"
+      ],
+      "keywordsFound": [],
+      "keywordsMissing": [
+        "React",
+        "Angular",
+        "Vue",
+        "Next.js",
+        "Nuxt.js",
+        "Svelte",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Express"
+      ],
+      "detectedTechStack": [],
+      "experienceLevel": "junior",
+      "jobRoleMatch": {
+        "Frontend Developer": 0,
+        "Backend Developer": 0,
+        "Full Stack Developer": 0,
+        "Mobile Developer": 0,
+        "DevOps Engineer": 0
+      },
+      "extractedData": {
+        "name": "",
+        "email": "ahadinashhamza@gmail.com",
+        "phone": "9713155281",
+        "location": "Bhopal, MP",
+        "summary": "",
+        "experience": [],
+        "education": [],
+        "skills": [],
+        "projects": [],
+        "certifications": [],
+        "languages": []
+      }
+    }
+  ]
+}

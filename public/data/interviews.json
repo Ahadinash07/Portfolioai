@@ -1,0 +1,217 @@
+{
+  "interviews": [
+    {
+      "id": "i1",
+      "userId": "u1",
+      "sessionName": "React Developer Interview",
+      "techStack": [
+        "React",
+        "JavaScript"
+      ],
+      "difficulty": "medium",
+      "totalQuestions": 10,
+      "startedAt": "2024-01-25T10:00:00.000Z",
+      "completedAt": "2024-01-25T10:35:00.000Z",
+      "status": "completed",
+      "score": 78,
+      "timeTaken": 2100,
+      "answers": [],
+      "feedback": {
+        "strong": [
+          "React Hooks",
+          "Component Lifecycle"
+        ],
+        "improve": [
+          "Performance Optimization",
+          "Testing"
+        ],
+        "nextTopics": [
+          "React Query",
+          "Zustand",
+          "Advanced Patterns"
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "userId": "u2",
+      "sessionName": "Python Backend Interview",
+      "techStack": [
+        "Python",
+        "Django"
+      ],
+      "difficulty": "hard",
+      "totalQuestions": 15,
+      "startedAt": "2024-02-20T14:00:00.000Z",
+      "completedAt": "2024-02-20T15:00:00.000Z",
+      "status": "completed",
+      "score": 85,
+      "timeTaken": 3600,
+      "answers": [],
+      "feedback": {
+        "strong": [
+          "Django ORM",
+          "REST API Design",
+          "Python OOP"
+        ],
+        "improve": [
+          "Async Programming"
+        ],
+        "nextTopics": [
+          "FastAPI",
+          "Advanced Django",
+          "Celery"
+        ]
+      }
+    },
+    {
+      "id": "2412c079-7231-4e37-bbec-0d54fcbc9e97",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "sessionName": "React Interview",
+      "techStack": [
+        "React"
+      ],
+      "difficulty": "hard",
+      "totalQuestions": 10,
+      "startedAt": "2026-02-21T14:37:58.052Z",
+      "completedAt": null,
+      "status": "ongoing",
+      "score": 0,
+      "timeTaken": 0,
+      "answers": [],
+      "feedback": {
+        "strong": [],
+        "improve": [],
+        "nextTopics": []
+      }
+    },
+    {
+      "id": "5dd02913-c578-4738-8c79-0187589be573",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "sessionName": "React Interview",
+      "techStack": [
+        "React"
+      ],
+      "difficulty": "mixed",
+      "totalQuestions": 10,
+      "startedAt": "2026-02-21T16:14:37.793Z",
+      "completedAt": null,
+      "status": "ongoing",
+      "score": 0,
+      "timeTaken": 0,
+      "answers": [],
+      "feedback": {
+        "strong": [],
+        "improve": [],
+        "nextTopics": []
+      }
+    },
+    {
+      "id": "a77a369b-19d4-42b3-8004-279729a4f3a5",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "sessionName": "React & Node.js Interview",
+      "techStack": [
+        "React",
+        "Node.js"
+      ],
+      "difficulty": "mixed",
+      "totalQuestions": 20,
+      "startedAt": "2026-02-21T17:31:01.618Z",
+      "completedAt": null,
+      "status": "ongoing",
+      "score": 0,
+      "timeTaken": 0,
+      "answers": [],
+      "feedback": {
+        "strong": [],
+        "improve": [],
+        "nextTopics": []
+      }
+    },
+    {
+      "id": "2b64525d-4220-4341-8b14-be144ac11094",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "sessionName": "TypeScript Interview",
+      "techStack": [
+        "TypeScript"
+      ],
+      "difficulty": "medium",
+      "totalQuestions": 20,
+      "startedAt": "2026-02-21T17:31:55.588Z",
+      "completedAt": null,
+      "status": "ongoing",
+      "score": 0,
+      "timeTaken": 0,
+      "answers": [],
+      "feedback": {
+        "strong": [],
+        "improve": [],
+        "nextTopics": []
+      }
+    },
+    {
+      "id": "4ce9fb3b-bf83-4f8e-9ac3-411222c0f988",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "sessionName": "Next.js & TypeScript Interview",
+      "techStack": [
+        "Next.js",
+        "TypeScript"
+      ],
+      "difficulty": "medium",
+      "totalQuestions": 10,
+      "startedAt": "2026-02-22T07:14:03.609Z",
+      "completedAt": null,
+      "status": "ongoing",
+      "score": 0,
+      "timeTaken": 0,
+      "answers": [],
+      "feedback": {
+        "strong": [],
+        "improve": [],
+        "nextTopics": []
+      }
+    },
+    {
+      "id": "3bf88f70-6950-4b10-a2ad-2a2964d9fb0c",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "sessionName": "React Interview",
+      "techStack": [
+        "React"
+      ],
+      "difficulty": "medium",
+      "totalQuestions": 10,
+      "startedAt": "2026-02-22T07:14:19.289Z",
+      "completedAt": null,
+      "status": "ongoing",
+      "score": 0,
+      "timeTaken": 0,
+      "answers": [],
+      "feedback": {
+        "strong": [],
+        "improve": [],
+        "nextTopics": []
+      }
+    },
+    {
+      "id": "3983e93a-5977-4149-bb82-f114c1b88b28",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "sessionName": "React Interview",
+      "techStack": [
+        "React"
+      ],
+      "difficulty": "medium",
+      "totalQuestions": 10,
+      "startedAt": "2026-02-22T10:28:21.314Z",
+      "completedAt": null,
+      "status": "ongoing",
+      "score": 0,
+      "timeTaken": 0,
+      "answers": [],
+      "feedback": {
+        "strong": [],
+        "improve": [],
+        "nextTopics": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+    "ideas": [
+        {
+            "id": "1",
+            "userId": "u1",
+            "content": "Add a Dark Mode toggle to the portfolio templates!",
+            "createdAt": "2024-03-20T10:00:00.000Z"
+        },
+        {
+            "id": "2",
+            "userId": "u2",
+            "content": "A feature to export interview performance as a PDF report.",
+            "createdAt": "2024-03-21T11:00:00.000Z"
+        }
+    ]
+}

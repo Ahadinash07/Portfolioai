@@ -1,0 +1,126 @@
+{
+    "javascript": [
+        {
+            "label": "useState Hook",
+            "insertText": "const [${1:state}, set${2:State}] = useState(${3:initialValue});",
+            "detail": "React useState hook",
+            "kind": "Snippet"
+        },
+        {
+            "label": "useEffect Hook",
+            "insertText": "useEffect(() => {\n\t${1:// effect}\n\treturn () => {\n\t\t${2:// cleanup}\n\t};\n}, [${3:deps}]);",
+            "detail": "React useEffect hook",
+            "kind": "Snippet"
+        },
+        {
+            "label": "useCallback Hook",
+            "insertText": "const ${1:fn} = useCallback((${2:args}) => {\n\t${3:// body}\n}, [${4:deps}]);",
+            "detail": "React useCallback hook",
+            "kind": "Snippet"
+        },
+        {
+            "label": "useMemo Hook",
+            "insertText": "const ${1:value} = useMemo(() => {\n\treturn ${2:computation};\n}, [${3:deps}]);",
+            "detail": "React useMemo hook",
+            "kind": "Snippet"
+        },
+        {
+            "label": "Async Fetch",
+            "insertText": "const fetch${1:Data} = async () => {\n\ttry {\n\t\tconst response = await fetch('${2:url}');\n\t\tif (!response.ok) throw new Error('Failed to fetch');\n\t\tconst data = await response.json();\n\t\t${3:// handle data}\n\t} catch (error) {\n\t\tconsole.error('Error:', error);\n\t}\n};",
+            "detail": "Async fetch with error handling",
+            "kind": "Snippet"
+        },
+        {
+            "label": "Try/Catch Async",
+            "insertText": "try {\n\tconst result = await ${1:asyncFunction}();\n\t${2:// handle result}\n} catch (error) {\n\tif (error instanceof Error) {\n\t\tconsole.error(error.message);\n\t}\n}",
+            "detail": "Try/catch for async operations",
+            "kind": "Snippet"
+        },
+        {
+            "label": "Array Reduce",
+            "insertText": "const ${1:result} = ${2:arr}.reduce((${3:acc}, ${4:item}) => {\n\t${5:return acc}\n}, ${6:initialValue});",
+            "detail": "Array reduce pattern",
+            "kind": "Snippet"
+        },
+        {
+            "label": "Debounce Function",
+            "insertText": "function debounce(fn, delay) {\n\tlet timer;\n\treturn (...args) => {\n\t\tclearTimeout(timer);\n\t\ttimer = setTimeout(() => fn(...args), delay);\n\t};\n}",
+            "detail": "Debounce utility function",
+            "kind": "Snippet"
+        },
+        {
+            "label": "Binary Search",
+            "insertText": "function binarySearch(arr, target) {\n\tlet left = 0, right = arr.length - 1;\n\twhile (left <= right) {\n\t\tconst mid = Math.floor((left + right) / 2);\n\t\tif (arr[mid] === target) return mid;\n\t\tif (arr[mid] < target) left = mid + 1;\n\t\telse right = mid - 1;\n\t}\n\treturn -1;\n}",
+            "detail": "Binary search algorithm",
+            "kind": "Snippet"
+        },
+        {
+            "label": "Two Sum (HashMap)",
+            "insertText": "function twoSum(nums, target) {\n\tconst map = new Map();\n\tfor (let i = 0; i < nums.length; i++) {\n\t\tconst complement = target - nums[i];\n\t\tif (map.has(complement)) return [map.get(complement), i];\n\t\tmap.set(nums[i], i);\n\t}\n\treturn [];\n}",
+            "detail": "Two Sum with HashMap - O(n)",
+            "kind": "Snippet"
+        },
+        {
+            "label": "BFS Template",
+            "insertText": "function bfs(graph, start) {\n\tconst visited = new Set();\n\tconst queue = [start];\n\tvisited.add(start);\n\twhile (queue.length > 0) {\n\t\tconst node = queue.shift();\n\t\tfor (const neighbor of graph[node]) {\n\t\t\tif (!visited.has(neighbor)) {\n\t\t\t\tvisited.add(neighbor);\n\t\t\t\tqueue.push(neighbor);\n\t\t\t}\n\t\t}\n\t}\n}",
+            "detail": "BFS graph traversal template",
+            "kind": "Snippet"
+        },
+        {
+            "label": "DFS Template",
+            "insertText": "function dfs(graph, node, visited = new Set()) {\n\tvisited.add(node);\n\tfor (const neighbor of graph[node]) {\n\t\tif (!visited.has(neighbor)) {\n\t\t\tdfs(graph, neighbor, visited);\n\t\t}\n\t}\n}",
+            "detail": "DFS graph traversal template",
+            "kind": "Snippet"
+        },
+        {
+            "label": "Merge Sort",
+            "insertText": "function mergeSort(arr) {\n\tif (arr.length <= 1) return arr;\n\tconst mid = Math.floor(arr.length / 2);\n\tconst left = mergeSort(arr.slice(0, mid));\n\tconst right = mergeSort(arr.slice(mid));\n\treturn merge(left, right);\n}\n\nfunction merge(left, right) {\n\tconst result = [];\n\tlet i = 0, j = 0;\n\twhile (i < left.length && j < right.length) {\n\t\tif (left[i] <= right[j]) result.push(left[i++]);\n\t\telse result.push(right[j++]);\n\t}\n\treturn [...result, ...left.slice(i), ...right.slice(j)];\n}",
+            "detail": "Merge sort - O(n log n)",
+            "kind": "Snippet"
+        },
+        {
+            "label": "React Component",
+            "insertText": "export default function ${1:Component}({ ${2:props} }) {\n\treturn (\n\t\t<div>\n\t\t\t${3:content}\n\t\t</div>\n\t);\n}",
+            "detail": "Functional React component",
+            "kind": "Snippet"
+        },
+        {
+            "label": "Event Handler",
+            "insertText": "const handle${1:Event} = (e) => {\n\te.preventDefault();\n\t${2:// handler logic}\n};",
+            "detail": "Event handler pattern",
+            "kind": "Snippet"
+        }
+    ],
+    "python": [
+        {
+            "label": "List Comprehension",
+            "insertText": "${1:result} = [${2:expr} for ${3:item} in ${4:iterable} if ${5:condition}]",
+            "detail": "List comprehension with filter",
+            "kind": "Snippet"
+        },
+        {
+            "label": "Dict Comprehension",
+            "insertText": "${1:result} = {${2:key}: ${3:value} for ${4:item} in ${5:iterable}}",
+            "detail": "Dictionary comprehension",
+            "kind": "Snippet"
+        },
+        {
+            "label": "Context Manager",
+            "insertText": "with open('${1:file}', '${2:r}') as f:\n\t${3:data} = f.read()",
+            "detail": "File context manager",
+            "kind": "Snippet"
+        },
+        {
+            "label": "Class Template",
+            "insertText": "class ${1:ClassName}:\n\tdef __init__(self, ${2:args}):\n\t\tself.${3:attr} = ${2:args}\n\n\tdef ${4:method}(self):\n\t\t${5:pass}",
+            "detail": "Python class template",
+            "kind": "Snippet"
+        },
+        {
+            "label": "Decorator",
+            "insertText": "def ${1:decorator}(func):\n\tdef wrapper(*args, **kwargs):\n\t\t${2:# before}\n\t\tresult = func(*args, **kwargs)\n\t\t${3:# after}\n\t\treturn result\n\treturn wrapper",
+            "detail": "Function decorator pattern",
+            "kind": "Snippet"
+        }
+    ]
+}

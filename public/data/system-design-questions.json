@@ -1,0 +1,614 @@
+{
+    "questions": [
+        {
+            "id": "sd1",
+            "title": "Design a URL Shortener (like bit.ly)",
+            "difficulty": "medium",
+            "category": "web",
+            "timeLimit": 45,
+            "requirements": [
+                "Short URL generation",
+                "Redirect to original URL",
+                "Analytics (click count)",
+                "Custom aliases",
+                "Expiration support"
+            ],
+            "components": [
+                "Client",
+                "Load Balancer",
+                "API Gateway",
+                "URL Service",
+                "Cache (Redis)",
+                "Database (NoSQL)",
+                "Analytics Service"
+            ],
+            "evaluationCriteria": {
+                "scalability": "Handle 100M+ URLs, 1B+ redirects/day",
+                "reliability": "99.99% uptime, no data loss",
+                "performance": "Redirect in <100ms",
+                "security": "Rate limiting, abuse prevention"
+            },
+            "referenceDesign": {
+                "nodes": [
+                    "Client",
+                    "CDN",
+                    "Load Balancer",
+                    "API Server",
+                    "Redis Cache",
+                    "Cassandra DB",
+                    "Analytics Queue",
+                    "Analytics Worker"
+                ],
+                "connections": [
+                    [
+                        "Client",
+                        "CDN"
+                    ],
+                    [
+                        "CDN",
+                        "Load Balancer"
+                    ],
+                    [
+                        "Load Balancer",
+                        "API Server"
+                    ],
+                    [
+                        "API Server",
+                        "Redis Cache"
+                    ],
+                    [
+                        "API Server",
+                        "Cassandra DB"
+                    ],
+                    [
+                        "API Server",
+                        "Analytics Queue"
+                    ],
+                    [
+                        "Analytics Queue",
+                        "Analytics Worker"
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "sd2",
+            "title": "Design Twitter/X",
+            "difficulty": "hard",
+            "category": "social",
+            "timeLimit": 60,
+            "requirements": [
+                "Post tweets (280 chars)",
+                "Follow/unfollow users",
+                "News feed generation",
+                "Like, retweet, reply",
+                "Trending topics",
+                "Search"
+            ],
+            "components": [
+                "Client",
+                "Load Balancer",
+                "API Gateway",
+                "Tweet Service",
+                "User Service",
+                "Timeline Service",
+                "Fan-out Service",
+                "Search Service",
+                "Cache",
+                "Database",
+                "Message Queue",
+                "CDN"
+            ],
+            "evaluationCriteria": {
+                "scalability": "500M users, 500K tweets/sec",
+                "reliability": "Timeline consistency, eventual consistency OK",
+                "performance": "Feed load <1s",
+                "security": "Content moderation, rate limiting"
+            },
+            "referenceDesign": {
+                "nodes": [
+                    "Client",
+                    "CDN",
+                    "Load Balancer",
+                    "API Gateway",
+                    "Tweet Service",
+                    "Timeline Service",
+                    "Fan-out Worker",
+                    "Redis Cache",
+                    "MySQL (Users)",
+                    "Cassandra (Tweets)",
+                    "Kafka Queue",
+                    "Search (Elasticsearch)"
+                ],
+                "connections": [
+                    [
+                        "Client",
+                        "CDN"
+                    ],
+                    [
+                        "CDN",
+                        "Load Balancer"
+                    ],
+                    [
+                        "Load Balancer",
+                        "API Gateway"
+                    ],
+                    [
+                        "API Gateway",
+                        "Tweet Service"
+                    ],
+                    [
+                        "API Gateway",
+                        "Timeline Service"
+                    ],
+                    [
+                        "Tweet Service",
+                        "Kafka Queue"
+                    ],
+                    [
+                        "Kafka Queue",
+                        "Fan-out Worker"
+                    ],
+                    [
+                        "Fan-out Worker",
+                        "Redis Cache"
+                    ],
+                    [
+                        "Timeline Service",
+                        "Redis Cache"
+                    ],
+                    [
+                        "Tweet Service",
+                        "Cassandra (Tweets)"
+                    ],
+                    [
+                        "API Gateway",
+                        "Search (Elasticsearch)"
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "sd3",
+            "title": "Design YouTube",
+            "difficulty": "hard",
+            "category": "streaming",
+            "timeLimit": 60,
+            "requirements": [
+                "Video upload & processing",
+                "Video streaming (adaptive bitrate)",
+                "Search & recommendations",
+                "Comments & likes",
+                "Subscriptions & notifications",
+                "Analytics"
+            ],
+            "components": [
+                "Client",
+                "CDN",
+                "Upload Service",
+                "Transcoding Service",
+                "Object Storage",
+                "Metadata DB",
+                "Search Service",
+                "Recommendation Engine",
+                "Notification Service"
+            ],
+            "evaluationCriteria": {
+                "scalability": "1B daily active users, 500 hours video/min",
+                "reliability": "Video always available, no data loss",
+                "performance": "Start playback <2s, adaptive quality",
+                "security": "DRM, content ID, age restrictions"
+            },
+            "referenceDesign": {
+                "nodes": [
+                    "Client",
+                    "CDN",
+                    "Load Balancer",
+                    "API Gateway",
+                    "Upload Service",
+                    "Transcoding Pipeline",
+                    "S3 Storage",
+                    "MySQL (Metadata)",
+                    "Elasticsearch",
+                    "ML Recommendation",
+                    "Redis Cache",
+                    "Kafka",
+                    "Notification Service"
+                ],
+                "connections": [
+                    [
+                        "Client",
+                        "CDN"
+                    ],
+                    [
+                        "CDN",
+                        "Load Balancer"
+                    ],
+                    [
+                        "Load Balancer",
+                        "API Gateway"
+                    ],
+                    [
+                        "API Gateway",
+                        "Upload Service"
+                    ],
+                    [
+                        "Upload Service",
+                        "Transcoding Pipeline"
+                    ],
+                    [
+                        "Transcoding Pipeline",
+                        "S3 Storage"
+                    ],
+                    [
+                        "API Gateway",
+                        "MySQL (Metadata)"
+                    ],
+                    [
+                        "API Gateway",
+                        "Redis Cache"
+                    ],
+                    [
+                        "API Gateway",
+                        "Elasticsearch"
+                    ],
+                    [
+                        "API Gateway",
+                        "ML Recommendation"
+                    ],
+                    [
+                        "API Gateway",
+                        "Kafka"
+                    ],
+                    [
+                        "Kafka",
+                        "Notification Service"
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "sd4",
+            "title": "Design WhatsApp",
+            "difficulty": "hard",
+            "category": "messaging",
+            "timeLimit": 60,
+            "requirements": [
+                "1-on-1 messaging",
+                "Group chats (up to 256)",
+                "Media sharing",
+                "Read receipts (double tick)",
+                "End-to-end encryption",
+                "Online/offline status"
+            ],
+            "components": [
+                "Client",
+                "Load Balancer",
+                "WebSocket Server",
+                "Message Service",
+                "Group Service",
+                "Media Service",
+                "Presence Service",
+                "Push Notification",
+                "Encryption Service",
+                "Database"
+            ],
+            "evaluationCriteria": {
+                "scalability": "2B users, 100B messages/day",
+                "reliability": "Message delivery guarantee, ordering",
+                "performance": "Message delivery <100ms",
+                "security": "E2E encryption, no server-side access to content"
+            },
+            "referenceDesign": {
+                "nodes": [
+                    "Client",
+                    "WebSocket Gateway",
+                    "Load Balancer",
+                    "Chat Service",
+                    "Group Service",
+                    "Cassandra (Messages)",
+                    "Redis (Presence)",
+                    "S3 (Media)",
+                    "Push Service",
+                    "Encryption Layer"
+                ],
+                "connections": [
+                    [
+                        "Client",
+                        "WebSocket Gateway"
+                    ],
+                    [
+                        "WebSocket Gateway",
+                        "Load Balancer"
+                    ],
+                    [
+                        "Load Balancer",
+                        "Chat Service"
+                    ],
+                    [
+                        "Chat Service",
+                        "Cassandra (Messages)"
+                    ],
+                    [
+                        "Chat Service",
+                        "Redis (Presence)"
+                    ],
+                    [
+                        "Chat Service",
+                        "S3 (Media)"
+                    ],
+                    [
+                        "Chat Service",
+                        "Push Service"
+                    ],
+                    [
+                        "Client",
+                        "Encryption Layer"
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "sd5",
+            "title": "Design Uber",
+            "difficulty": "hard",
+            "category": "location",
+            "timeLimit": 60,
+            "requirements": [
+                "Rider-driver matching",
+                "Real-time location tracking",
+                "Fare estimation",
+                "Payment processing",
+                "Trip history",
+                "Surge pricing"
+            ],
+            "components": [
+                "Rider App",
+                "Driver App",
+                "API Gateway",
+                "Matching Service",
+                "Location Service",
+                "Pricing Service",
+                "Payment Service",
+                "Trip Service",
+                "Notification Service",
+                "Map Service"
+            ],
+            "evaluationCriteria": {
+                "scalability": "20M rides/day, millions of concurrent location updates",
+                "reliability": "No missed ride requests, payment consistency",
+                "performance": "Match driver <30s, location update every 4s",
+                "security": "Payment security, user privacy"
+            },
+            "referenceDesign": {
+                "nodes": [
+                    "Rider App",
+                    "Driver App",
+                    "API Gateway",
+                    "Load Balancer",
+                    "Matching Service",
+                    "Location Service (Geospatial)",
+                    "Redis (Driver Locations)",
+                    "Pricing Engine",
+                    "Trip Service",
+                    "PostgreSQL",
+                    "Kafka",
+                    "Payment Service",
+                    "Push Notifications"
+                ],
+                "connections": [
+                    [
+                        "Rider App",
+                        "API Gateway"
+                    ],
+                    [
+                        "Driver App",
+                        "API Gateway"
+                    ],
+                    [
+                        "API Gateway",
+                        "Load Balancer"
+                    ],
+                    [
+                        "Load Balancer",
+                        "Matching Service"
+                    ],
+                    [
+                        "Matching Service",
+                        "Location Service (Geospatial)"
+                    ],
+                    [
+                        "Location Service (Geospatial)",
+                        "Redis (Driver Locations)"
+                    ],
+                    [
+                        "Load Balancer",
+                        "Pricing Engine"
+                    ],
+                    [
+                        "Load Balancer",
+                        "Trip Service"
+                    ],
+                    [
+                        "Trip Service",
+                        "PostgreSQL"
+                    ],
+                    [
+                        "Trip Service",
+                        "Kafka"
+                    ],
+                    [
+                        "Kafka",
+                        "Payment Service"
+                    ],
+                    [
+                        "Kafka",
+                        "Push Notifications"
+                    ]
+                ]
+            }
+        }
+    ],
+    "rubrics": {
+        "scalability": {
+            "weight": 25,
+            "criteria": [
+                "Horizontal scaling support",
+                "Database sharding strategy",
+                "Caching layer present",
+                "CDN for static content",
+                "Load balancing"
+            ]
+        },
+        "reliability": {
+            "weight": 25,
+            "criteria": [
+                "Data replication",
+                "Failover mechanisms",
+                "Message queue for async",
+                "Idempotency",
+                "Health checks"
+            ]
+        },
+        "performance": {
+            "weight": 20,
+            "criteria": [
+                "Caching at multiple levels",
+                "Database indexing",
+                "Connection pooling",
+                "Async processing",
+                "CDN for edge delivery"
+            ]
+        },
+        "security": {
+            "weight": 15,
+            "criteria": [
+                "Authentication",
+                "Rate limiting",
+                "Data encryption",
+                "Input validation",
+                "Access control"
+            ]
+        },
+        "completeness": {
+            "weight": 15,
+            "criteria": [
+                "All requirements addressed",
+                "API design mentioned",
+                "Data model discussed",
+                "Trade-offs explained",
+                "Monitoring/alerting"
+            ]
+        }
+    },
+    "templates": {
+        "url-shortener": {
+            "name": "URL Shortener",
+            "nodes": [
+                {
+                    "id": "1",
+                    "type": "client",
+                    "label": "Client",
+                    "x": 100,
+                    "y": 200
+                },
+                {
+                    "id": "2",
+                    "type": "networking",
+                    "label": "Load Balancer",
+                    "x": 300,
+                    "y": 200
+                },
+                {
+                    "id": "3",
+                    "type": "service",
+                    "label": "URL Service",
+                    "x": 500,
+                    "y": 200
+                },
+                {
+                    "id": "4",
+                    "type": "cache",
+                    "label": "Redis",
+                    "x": 500,
+                    "y": 50
+                },
+                {
+                    "id": "5",
+                    "type": "database",
+                    "label": "Cassandra",
+                    "x": 700,
+                    "y": 200
+                },
+                {
+                    "id": "6",
+                    "type": "service",
+                    "label": "Analytics",
+                    "x": 700,
+                    "y": 50
+                }
+            ]
+        },
+        "twitter": {
+            "name": "Twitter/X",
+            "nodes": [
+                {
+                    "id": "1",
+                    "type": "client",
+                    "label": "Client",
+                    "x": 50,
+                    "y": 200
+                },
+                {
+                    "id": "2",
+                    "type": "networking",
+                    "label": "CDN",
+                    "x": 200,
+                    "y": 200
+                },
+                {
+                    "id": "3",
+                    "type": "networking",
+                    "label": "API Gateway",
+                    "x": 350,
+                    "y": 200
+                },
+                {
+                    "id": "4",
+                    "type": "service",
+                    "label": "Tweet Service",
+                    "x": 500,
+                    "y": 100
+                },
+                {
+                    "id": "5",
+                    "type": "service",
+                    "label": "Timeline Service",
+                    "x": 500,
+                    "y": 300
+                },
+                {
+                    "id": "6",
+                    "type": "messaging",
+                    "label": "Kafka",
+                    "x": 650,
+                    "y": 100
+                },
+                {
+                    "id": "7",
+                    "type": "cache",
+                    "label": "Redis",
+                    "x": 650,
+                    "y": 300
+                },
+                {
+                    "id": "8",
+                    "type": "database",
+                    "label": "Cassandra",
+                    "x": 800,
+                    "y": 200
+                }
+            ]
+        }
+    }
+}

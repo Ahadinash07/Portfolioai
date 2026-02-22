@@ -1,0 +1,53 @@
+{
+    "name": "PortfolioAI",
+    "short_name": "PortfolioAI",
+    "description": "AI-Powered Career Development Platform",
+    "start_url": "/dashboard",
+    "display": "standalone",
+    "background_color": "#0a0a0a",
+    "theme_color": "#6d28d9",
+    "orientation": "any",
+    "categories": [
+        "education",
+        "productivity"
+    ],
+    "icons": [
+        {
+            "src": "/favicon.ico",
+            "sizes": "48x48",
+            "type": "image/x-icon"
+        },
+        {
+            "src": "/favicon.ico",
+            "sizes": "192x192",
+            "type": "image/x-icon"
+        },
+        {
+            "src": "/favicon.ico",
+            "sizes": "512x512",
+            "type": "image/x-icon"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Dashboard",
+            "url": "/dashboard",
+            "description": "Go to Dashboard"
+        },
+        {
+            "name": "Interview Prep",
+            "url": "/interview",
+            "description": "Start Interview Practice"
+        },
+        {
+            "name": "Resume",
+            "url": "/resume/upload",
+            "description": "Upload Resume"
+        },
+        {
+            "name": "Portfolio",
+            "url": "/portfolio/builder",
+            "description": "Build Portfolio"
+        }
+    ]
+}

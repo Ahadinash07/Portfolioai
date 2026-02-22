@@ -1,0 +1,192 @@
+{
+    "javascript": [
+        {
+            "id": "no-var",
+            "pattern": "\\bvar\\s+",
+            "severity": "warning",
+            "message": "Use const or let instead of var",
+            "fix": "Replace 'var' with 'const' for immutable bindings or 'let' for mutable ones",
+            "category": "Best Practice"
+        },
+        {
+            "id": "loose-equality",
+            "pattern": "[^!=]==[^=]",
+            "severity": "warning",
+            "message": "Use strict equality (===) instead of loose equality (==)",
+            "fix": "Replace '==' with '===' to avoid type coercion bugs",
+            "category": "Bug Prevention"
+        },
+        {
+            "id": "console-log",
+            "pattern": "console\\.(log|warn|error|info|debug)\\(",
+            "severity": "info",
+            "message": "Console statement left in code — remove before production",
+            "fix": "Remove or replace with a proper logging utility",
+            "category": "Cleanup"
+        },
+        {
+            "id": "alert-usage",
+            "pattern": "\\balert\\(",
+            "severity": "warning",
+            "message": "Avoid using alert() — use proper UI notifications",
+            "fix": "Replace alert() with toast notification or modal dialog",
+            "category": "Best Practice"
+        },
+        {
+            "id": "eval-usage",
+            "pattern": "\\beval\\(",
+            "severity": "error",
+            "message": "Never use eval() — serious security risk",
+            "fix": "Use JSON.parse() for data or Function() constructor if absolutely necessary",
+            "category": "Security"
+        },
+        {
+            "id": "no-semicolon",
+            "pattern": "[^;{}\\s/\\*]\\s*$",
+            "severity": "info",
+            "message": "Missing semicolon at end of statement",
+            "fix": "Add semicolon for consistent code style",
+            "category": "Style"
+        },
+        {
+            "id": "callback-hell",
+            "pattern": "\\)\\s*=>\\s*\\{[^}]*\\)\\s*=>\\s*\\{[^}]*\\)\\s*=>",
+            "severity": "warning",
+            "message": "Deeply nested callbacks detected — consider using async/await",
+            "fix": "Refactor nested callbacks into async/await pattern for readability",
+            "category": "Readability"
+        },
+        {
+            "id": "magic-number",
+            "pattern": "(?<![.\\d])\\b(?:[2-9]\\d{2,}|[1-9]\\d{3,})\\b(?![.\\d])",
+            "severity": "info",
+            "message": "Magic number detected — consider using a named constant",
+            "fix": "Extract the number into a descriptively named constant",
+            "category": "Readability"
+        },
+        {
+            "id": "no-catch",
+            "pattern": "\\.then\\([^)]*\\)(?!\\.catch)",
+            "severity": "warning",
+            "message": "Promise chain without .catch() — missing error handling",
+            "fix": "Add .catch() handler or use try/catch with async/await",
+            "category": "Error Handling"
+        },
+        {
+            "id": "empty-catch",
+            "pattern": "catch\\s*\\([^)]*\\)\\s*\\{\\s*\\}",
+            "severity": "warning",
+            "message": "Empty catch block — errors are being silently swallowed",
+            "fix": "Add error handling logic or at minimum log the error",
+            "category": "Error Handling"
+        },
+        {
+            "id": "for-in-array",
+            "pattern": "for\\s*\\(\\s*(?:let|var|const)\\s+\\w+\\s+in\\s+",
+            "severity": "warning",
+            "message": "Using for...in on arrays can produce unexpected results",
+            "fix": "Use for...of, .forEach(), or a standard for loop for arrays",
+            "category": "Bug Prevention"
+        },
+        {
+            "id": "double-negation",
+            "pattern": "!![^!]",
+            "severity": "info",
+            "message": "Double negation (!!) can be replaced with Boolean()",
+            "fix": "Use Boolean(value) for clearer intent",
+            "category": "Readability"
+        },
+        {
+            "id": "todo-comment",
+            "pattern": "//\\s*TODO",
+            "severity": "info",
+            "message": "TODO comment found — remember to address before submission",
+            "fix": "Implement the TODO or remove if no longer needed",
+            "category": "Cleanup"
+        },
+        {
+            "id": "no-async-error",
+            "pattern": "async\\s+(?:function\\s+\\w+|\\([^)]*\\)\\s*=>|\\w+\\s*=>)[^]*?(?!try)[^]*?await",
+            "severity": "info",
+            "message": "Async function without try/catch — consider error handling",
+            "fix": "Wrap await calls in try/catch for proper error handling",
+            "category": "Error Handling"
+        }
+    ],
+    "python": [
+        {
+            "id": "mutable-default",
+            "pattern": "def\\s+\\w+\\([^)]*(?:=\\s*\\[\\]|=\\s*\\{\\}|=\\s*set\\(\\))",
+            "severity": "error",
+            "message": "Mutable default argument — will be shared across calls",
+            "fix": "Use None as default and initialize inside the function: def fn(x=None): x = x or []",
+            "category": "Bug Prevention"
+        },
+        {
+            "id": "range-len",
+            "pattern": "range\\(len\\(",
+            "severity": "warning",
+            "message": "Using range(len()) — use enumerate() instead",
+            "fix": "Replace 'for i in range(len(arr))' with 'for i, val in enumerate(arr)'",
+            "category": "Pythonic"
+        },
+        {
+            "id": "string-concat-loop",
+            "pattern": "for\\s+\\w+\\s+in\\s+.*:\\s*\\n\\s*\\w+\\s*\\+=\\s*['\"]",
+            "severity": "warning",
+            "message": "String concatenation in loop — use str.join() instead",
+            "fix": "Collect strings in a list and use ''.join(parts) at the end",
+            "category": "Performance"
+        },
+        {
+            "id": "bare-except",
+            "pattern": "except\\s*:",
+            "severity": "warning",
+            "message": "Bare except catches all exceptions including SystemExit and KeyboardInterrupt",
+            "fix": "Specify the exception type: except ValueError:",
+            "category": "Error Handling"
+        },
+        {
+            "id": "global-var",
+            "pattern": "\\bglobal\\s+\\w+",
+            "severity": "warning",
+            "message": "Using global variables — consider passing as function parameters",
+            "fix": "Refactor to pass values as function arguments or use a class",
+            "category": "Best Practice"
+        },
+        {
+            "id": "type-hint-missing",
+            "pattern": "def\\s+\\w+\\([^)]*\\)\\s*:",
+            "severity": "info",
+            "message": "Missing return type hint",
+            "fix": "Add return type annotation: def fn(x: int) -> int:",
+            "category": "Type Safety"
+        },
+        {
+            "id": "print-debug",
+            "pattern": "\\bprint\\(",
+            "severity": "info",
+            "message": "Print statement found — use logging module for production code",
+            "fix": "Replace print() with logging.info() or logging.debug()",
+            "category": "Cleanup"
+        }
+    ],
+    "common": [
+        {
+            "id": "long-line",
+            "pattern": ".{120,}",
+            "severity": "info",
+            "message": "Line exceeds 120 characters — consider breaking it up",
+            "fix": "Break long lines for better readability",
+            "category": "Style"
+        },
+        {
+            "id": "trailing-whitespace",
+            "pattern": "\\s+$",
+            "severity": "info",
+            "message": "Trailing whitespace detected",
+            "fix": "Remove trailing whitespace",
+            "category": "Style"
+        }
+    ]
+}

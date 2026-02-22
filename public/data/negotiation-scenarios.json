@@ -1,0 +1,289 @@
+{
+    "scenarios": [
+        {
+            "id": "first-offer",
+            "type": "first_offer",
+            "title": "First Offer Negotiation",
+            "description": "You received your first offer. How will you negotiate?",
+            "initialOffer": "₹14,00,000",
+            "targetRange": "₹16,00,000 - ₹20,00,000",
+            "dialogue": [
+                {
+                    "speaker": "hr",
+                    "text": "Congratulations! We'd like to offer you the role of Frontend Developer at ₹14L per annum. This is our standard offer for this level.",
+                    "responses": [
+                        {
+                            "text": "Thank you! I'm very excited about this opportunity. I'd like to discuss the compensation package further.",
+                            "score": 10,
+                            "next": 1,
+                            "feedback": "Great opening — enthusiastic but signaling you want to negotiate."
+                        },
+                        {
+                            "text": "That's too low. I need at least ₹20L.",
+                            "score": 2,
+                            "next": 2,
+                            "feedback": "Too aggressive. You haven't built rapport or justified your ask."
+                        },
+                        {
+                            "text": "That sounds great! I'll take it!",
+                            "score": 0,
+                            "next": 3,
+                            "feedback": "You left money on the table. Always negotiate."
+                        },
+                        {
+                            "text": "I appreciate the offer. Before we finalize, I'd love to understand the complete compensation story.",
+                            "score": 8,
+                            "next": 4,
+                            "feedback": "Good — asking about total comp before countering."
+                        }
+                    ]
+                },
+                {
+                    "speaker": "hr",
+                    "text": "Of course! What did you have in mind?",
+                    "responses": [
+                        {
+                            "text": "Based on my research and the value I bring with 3 years of React experience and my track record of improving performance by 40%, I was expecting something closer to ₹18L.",
+                            "score": 10,
+                            "next": 5,
+                            "feedback": "Excellent — data-driven, value-focused, specific number."
+                        },
+                        {
+                            "text": "I want ₹20L. That's my final number.",
+                            "score": 3,
+                            "next": 6,
+                            "feedback": "Too rigid. Negotiation is a conversation, not an ultimatum."
+                        },
+                        {
+                            "text": "I'm not sure... what's the range for this role?",
+                            "score": 5,
+                            "next": 7,
+                            "feedback": "Shows uncertainty. You should know market rates before negotiating."
+                        },
+                        {
+                            "text": "My current company is offering ₹16L for retention. Can you match or exceed that?",
+                            "score": 7,
+                            "next": 5,
+                            "feedback": "Good leverage, but be prepared to prove the competing offer."
+                        }
+                    ]
+                },
+                {
+                    "speaker": "hr",
+                    "text": "I understand your expectations, but ₹14L is already competitive for this level. We can't go much higher.",
+                    "responses": [
+                        {
+                            "text": "I respect that. Could we explore other components — signing bonus, ESOP, or annual bonus structure?",
+                            "score": 9,
+                            "next": 8,
+                            "feedback": "Smart pivot — negotiating total compensation, not just base salary."
+                        },
+                        {
+                            "text": "Then I'll have to decline. Thank you for your time.",
+                            "score": 1,
+                            "next": 9,
+                            "feedback": "Walking away too early. You haven't explored all options."
+                        },
+                        {
+                            "text": "Can we meet in the middle at ₹16L?",
+                            "score": 7,
+                            "next": 8,
+                            "feedback": "Reasonable compromise approach."
+                        }
+                    ]
+                },
+                {
+                    "speaker": "system",
+                    "text": "You accepted ₹14L without negotiating. Tip: 87% of hiring managers expect candidates to negotiate. You likely left ₹2-4L on the table.",
+                    "responses": []
+                },
+                {
+                    "speaker": "hr",
+                    "text": "Sure, the total package includes base salary, 10% annual bonus, and standard benefits. What specific adjustments are you looking for?",
+                    "responses": [
+                        {
+                            "text": "I'd appreciate a conversation about the ESOP grants, joining bonus, and performance review timeline.",
+                            "score": 9,
+                            "next": 8,
+                            "feedback": "Great — expanding the pie, not just fighting over base."
+                        },
+                        {
+                            "text": "Just increase the base to ₹18L and I'll sign today.",
+                            "score": 6,
+                            "next": 5,
+                            "feedback": "Direct but may limit other comp components."
+                        }
+                    ]
+                },
+                {
+                    "speaker": "hr",
+                    "text": "I hear you. Let me discuss with the hiring manager. We might be able to offer ₹16L with a ₹1L signing bonus. How does that sound?",
+                    "responses": [
+                        {
+                            "text": "That's a strong offer. Can we also discuss the ESOP component and a 6-month review for a raise based on performance?",
+                            "score": 10,
+                            "next": 10,
+                            "feedback": "Excellent — you secured a raise AND set up future growth."
+                        },
+                        {
+                            "text": "₹16L + ₹1L signing bonus works for me. I'll accept.",
+                            "score": 7,
+                            "next": 10,
+                            "feedback": "Good result. You negotiated ₹3L more than the initial offer!"
+                        },
+                        {
+                            "text": "I need ₹18L base minimum. No compromises.",
+                            "score": 3,
+                            "next": 9,
+                            "feedback": "Too rigid after they've shown flexibility. Risk losing the offer."
+                        }
+                    ]
+                },
+                {
+                    "speaker": "hr",
+                    "text": "₹20L is significantly above our budget for this level. Can you walk me through your justification?",
+                    "responses": [
+                        {
+                            "text": "Looking at my research, the market range for 3+ years React developers in Bangalore is ₹16-22L. I believe my contributions and portfolio justify the higher end.",
+                            "score": 8,
+                            "next": 5,
+                            "feedback": "Good recovery — using market data to justify a high ask."
+                        },
+                        {
+                            "text": "That's just what I'm worth. Take it or leave it.",
+                            "score": 1,
+                            "next": 9,
+                            "feedback": "Arrogance without data. This approach rarely works."
+                        }
+                    ]
+                },
+                {
+                    "speaker": "hr",
+                    "text": "For this role, our range is ₹12L to ₹17L. Your profile fits the middle to upper range.",
+                    "responses": [
+                        {
+                            "text": "Thank you for sharing. Given my background, I believe the upper end is appropriate. Can we discuss ₹17L plus some ESOP?",
+                            "score": 9,
+                            "next": 5,
+                            "feedback": "Smart — anchoring at their ceiling and adding equity."
+                        },
+                        {
+                            "text": "I'll take whatever you think is fair.",
+                            "score": 2,
+                            "next": 3,
+                            "feedback": "You gave up all power. Always anchor your own number."
+                        }
+                    ]
+                },
+                {
+                    "speaker": "hr",
+                    "text": "I appreciate your transparency. We can go to ₹16.5L base + ₹1L signing bonus + 0.05% ESOP vesting over 4 years. This brings total Year 1 to approximately ₹19.5L.",
+                    "responses": [
+                        {
+                            "text": "That's a compelling package. I'd like 24 hours to review the full offer letter and will get back to you.",
+                            "score": 10,
+                            "next": 10,
+                            "feedback": "Perfect — always take time to review. Never accept on the spot."
+                        },
+                        {
+                            "text": "Deal! I'm in!",
+                            "score": 6,
+                            "next": 10,
+                            "feedback": "Good result but asking for a day to review is always better."
+                        }
+                    ]
+                },
+                {
+                    "speaker": "system",
+                    "text": "The company decided to move on to other candidates. Lesson: Know when to push and when to compromise. Always keep the conversation collaborative, not adversarial.",
+                    "responses": []
+                },
+                {
+                    "speaker": "system",
+                    "text": "Congratulations! You successfully negotiated your offer.",
+                    "responses": []
+                }
+            ]
+        },
+        {
+            "id": "counter-offer",
+            "type": "counter_offer",
+            "title": "Counter-Offer After Resignation",
+            "description": "Your current company made a counter-offer after you resigned. How do you handle it?",
+            "initialOffer": "₹18,00,000 (current) → ₹22,00,000 (counter)",
+            "targetRange": "Depends on new offer value",
+            "dialogue": [
+                {
+                    "speaker": "manager",
+                    "text": "I was disappointed to see your resignation. You're a key member of this team. We'd like to offer you ₹22L (from ₹18L) plus a promotion to Senior Engineer. Can we discuss?",
+                    "responses": [
+                        {
+                            "text": "I appreciate the offer and my time here. However, my decision wasn't purely salary-driven. I'm looking for new challenges and growth opportunities.",
+                            "score": 10,
+                            "next": 1,
+                            "feedback": "Excellent — shows it's about growth, not just money. This is the right approach in 90% of counter-offer situations."
+                        },
+                        {
+                            "text": "₹22L? That's more than the new offer! Let me reconsider.",
+                            "score": 3,
+                            "next": 2,
+                            "feedback": "Statistics show 80% of people who accept counter-offers leave within 6 months anyway. The underlying reasons don't change."
+                        },
+                        {
+                            "text": "Can you make it ₹25L? Then I'll stay.",
+                            "score": 4,
+                            "next": 3,
+                            "feedback": "Using a counter-offer as leverage can work but damages trust."
+                        },
+                        {
+                            "text": "I've already committed to the new company and I want to honor that commitment.",
+                            "score": 8,
+                            "next": 4,
+                            "feedback": "Shows integrity. The new company invested time in hiring you."
+                        }
+                    ]
+                },
+                {
+                    "speaker": "manager",
+                    "text": "What kind of growth opportunities are you looking for? We can create a new role for you.",
+                    "responses": [
+                        {
+                            "text": "I appreciate that, but I've made my decision after much thought. I'd like to make this transition as smooth as possible during my notice period.",
+                            "score": 9,
+                            "next": 4,
+                            "feedback": "Firm but professional. Focus on smooth transition."
+                        },
+                        {
+                            "text": "I want to lead the platform team. Can you guarantee that?",
+                            "score": 5,
+                            "next": 3,
+                            "feedback": "Getting promises during counter-offers is risky — they may not materialize."
+                        }
+                    ]
+                },
+                {
+                    "speaker": "system",
+                    "text": "You accepted the counter-offer. Statistics show 80% of employees who accept counter-offers leave within 6 months. The reasons you wanted to leave usually still exist. Your trust with leadership may also be damaged.",
+                    "responses": []
+                },
+                {
+                    "speaker": "manager",
+                    "text": "I understand. We'll miss you. Please let me know how I can help with the transition.",
+                    "responses": [
+                        {
+                            "text": "Thank you for understanding. I'll document everything thoroughly and train my replacement during the notice period.",
+                            "score": 10,
+                            "next": 4,
+                            "feedback": "Professional exit. You maintained the relationship for future networking."
+                        }
+                    ]
+                },
+                {
+                    "speaker": "system",
+                    "text": "You handled this professionally. Key takeaway: Counter-offers are usually reactive. The best time to negotiate your value is BEFORE you're ready to leave.",
+                    "responses": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,106 @@
+{
+    "themes": [
+        {
+            "id": "minimalist",
+            "name": "Minimalist",
+            "description": "Clean, typography-focused design with elegant whitespace",
+            "preview": "/previews/minimalist.png",
+            "colors": {
+                "background": "#ffffff",
+                "primary": "#1a1a1a",
+                "secondary": "#666666",
+                "accent": "#0070f3",
+                "text": "#1a1a1a"
+            },
+            "fonts": {
+                "heading": "Inter",
+                "body": "Inter"
+            }
+        },
+        {
+            "id": "cyberpunk",
+            "name": "Cyberpunk",
+            "description": "Neon-lit dark aesthetic with glitch effects",
+            "preview": "/previews/cyberpunk.png",
+            "colors": {
+                "background": "#0a0a0a",
+                "primary": "#00ffff",
+                "secondary": "#ff00ff",
+                "accent": "#ffff00",
+                "text": "#ffffff"
+            },
+            "fonts": {
+                "heading": "Orbitron",
+                "body": "Share Tech Mono"
+            }
+        },
+        {
+            "id": "glass",
+            "name": "Glass Morphism",
+            "description": "Frosted glassmorphism with gradient mesh backgrounds",
+            "preview": "/previews/glass.png",
+            "colors": {
+                "background": "#0f0f23",
+                "primary": "#a855f7",
+                "secondary": "#ec4899",
+                "accent": "#06b6d4",
+                "text": "#ffffff"
+            },
+            "fonts": {
+                "heading": "Outfit",
+                "body": "Inter"
+            }
+        },
+        {
+            "id": "neon",
+            "name": "Neon",
+            "description": "Electric neon green with retro LED aesthetics",
+            "preview": "/previews/neon.png",
+            "colors": {
+                "background": "#0a192f",
+                "primary": "#39ff14",
+                "secondary": "#00d4ff",
+                "accent": "#ff6b35",
+                "text": "#e6f1ff"
+            },
+            "fonts": {
+                "heading": "Press Start 2P",
+                "body": "Share Tech Mono"
+            }
+        },
+        {
+            "id": "developer",
+            "name": "Developer",
+            "description": "VSCode-inspired IDE theme with terminal aesthetics",
+            "preview": "/previews/developer.png",
+            "colors": {
+                "background": "#1e1e1e",
+                "primary": "#569cd6",
+                "secondary": "#4ec9b0",
+                "accent": "#ce9178",
+                "text": "#d4d4d4"
+            },
+            "fonts": {
+                "heading": "Fira Code",
+                "body": "Fira Code"
+            }
+        },
+        {
+            "id": "creative",
+            "name": "Creative",
+            "description": "Bold gradients with playful animations and shapes",
+            "preview": "/previews/creative.png",
+            "colors": {
+                "background": "#fafafa",
+                "primary": "#7c3aed",
+                "secondary": "#f43f5e",
+                "accent": "#f59e0b",
+                "text": "#1f2937"
+            },
+            "fonts": {
+                "heading": "Outfit",
+                "body": "DM Sans"
+            }
+        }
+    ]
+}

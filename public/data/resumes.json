@@ -1,0 +1,381 @@
+{
+  "resumes": [
+    {
+      "id": "r1",
+      "userId": "u1",
+      "fileName": "aarav_resume.pdf",
+      "uploadedAt": "2024-01-20T10:00:00.000Z",
+      "parsedData": {
+        "name": "Aarav Sharma",
+        "email": "aarav@example.com",
+        "phone": "+91-9876543210",
+        "location": "Mumbai, India",
+        "summary": "Full Stack Developer with 3+ years of experience building scalable web applications. Proficient in React, Node.js, and TypeScript.",
+        "experience": [
+          {
+            "company": "TechCorp India",
+            "role": "Frontend Developer",
+            "duration": "2022-2024",
+            "description": "Built and maintained customer-facing React applications. Improved page load times by 40% through code splitting and lazy loading.",
+            "technologies": [
+              "React",
+              "TypeScript",
+              "Redux",
+              "Tailwind CSS"
+            ]
+          },
+          {
+            "company": "StartupXYZ",
+            "role": "Junior Developer",
+            "duration": "2021-2022",
+            "description": "Developed REST APIs with Node.js and Express. Implemented authentication system serving 10K+ users.",
+            "technologies": [
+              "Node.js",
+              "Express",
+              "MongoDB",
+              "JWT"
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institution": "IIT Bombay",
+            "degree": "B.Tech Computer Science",
+            "year": "2021"
+          }
+        ],
+        "skills": [
+          "React",
+          "Node.js",
+          "TypeScript",
+          "JavaScript",
+          "MongoDB",
+          "Express",
+          "Redux",
+          "Tailwind CSS",
+          "Git",
+          "Docker"
+        ],
+        "projects": [
+          {
+            "name": "E-commerce Platform",
+            "description": "Full-stack e-commerce platform with payment integration, inventory management, and real-time order tracking.",
+            "tech": [
+              "React",
+              "Node.js",
+              "MongoDB",
+              "Stripe"
+            ],
+            "github": "https://github.com/aarav/ecommerce",
+            "live": "https://shop-demo.vercel.app"
+          },
+          {
+            "name": "Task Management App",
+            "description": "Kanban-style task management application with drag-and-drop, real-time collaboration, and team features.",
+            "tech": [
+              "Next.js",
+              "TypeScript",
+              "PostgreSQL"
+            ],
+            "github": "https://github.com/aarav/taskboard"
+          }
+        ],
+        "certifications": [
+          "AWS Certified Cloud Practitioner"
+        ],
+        "languages": [
+          "English",
+          "Hindi"
+        ]
+      },
+      "analysisId": "a1"
+    },
+    {
+      "id": "r2",
+      "userId": "u2",
+      "fileName": "priya_resume.pdf",
+      "uploadedAt": "2024-02-15T10:00:00.000Z",
+      "parsedData": {
+        "name": "Priya Patel",
+        "email": "priya@example.com",
+        "phone": "+91-9988776655",
+        "location": "Bangalore, India",
+        "summary": "Senior Backend Developer with 5+ years of experience in Python, Django, and cloud infrastructure. Led teams of 5+ engineers.",
+        "experience": [
+          {
+            "company": "Amazon India",
+            "role": "Senior Software Engineer",
+            "duration": "2022-2024",
+            "description": "Led backend team for logistics optimization. Reduced API response times by 60%. Managed microservices architecture.",
+            "technologies": [
+              "Python",
+              "Django",
+              "AWS",
+              "Docker",
+              "Kubernetes"
+            ]
+          },
+          {
+            "company": "Flipkart",
+            "role": "Software Engineer",
+            "duration": "2020-2022",
+            "description": "Built recommendation engine serving 1M+ daily active users. Implemented caching layer reducing database load by 45%.",
+            "technologies": [
+              "Python",
+              "PostgreSQL",
+              "Redis",
+              "Celery"
+            ]
+          },
+          {
+            "company": "Infosys",
+            "role": "Associate Developer",
+            "duration": "2019-2020",
+            "description": "Developed internal tools and APIs for client projects. Automated testing pipelines.",
+            "technologies": [
+              "Python",
+              "Flask",
+              "MySQL"
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institution": "NIT Trichy",
+            "degree": "B.Tech Information Technology",
+            "year": "2019"
+          }
+        ],
+        "skills": [
+          "Python",
+          "Django",
+          "PostgreSQL",
+          "Docker",
+          "Kubernetes",
+          "AWS",
+          "Redis",
+          "Celery",
+          "REST API",
+          "System Design",
+          "Git",
+          "CI/CD",
+          "Linux"
+        ],
+        "projects": [
+          {
+            "name": "Microservices Boilerplate",
+            "description": "Production-ready microservices template with service discovery, load balancing, and monitoring.",
+            "tech": [
+              "Python",
+              "Docker",
+              "Kubernetes",
+              "Prometheus"
+            ],
+            "github": "https://github.com/priya/microservices-bp"
+          },
+          {
+            "name": "Real-time Analytics Dashboard",
+            "description": "Real-time data analytics dashboard processing 100K+ events per minute.",
+            "tech": [
+              "Python",
+              "Kafka",
+              "PostgreSQL",
+              "React"
+            ],
+            "github": "https://github.com/priya/analytics-dash",
+            "live": "https://analytics-demo.vercel.app"
+          }
+        ],
+        "certifications": [
+          "AWS Solutions Architect",
+          "Google Cloud Professional"
+        ],
+        "languages": [
+          "English",
+          "Hindi",
+          "Gujarati"
+        ]
+      },
+      "analysisId": "a2"
+    },
+    {
+      "id": "58b93c3d-87d4-4039-ad48-16bcd408d683",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "fileName": "uploaded_resume.txt",
+      "uploadedAt": "2026-02-21T18:14:21.106Z",
+      "parsedData": {
+        "name": "Ahadinash Khan",
+        "email": "ahadinashhamza@gmail.com",
+        "phone": "9713155281",
+        "location": "",
+        "summary": "",
+        "experience": [],
+        "education": [
+          {
+            "institution": "Master of Computer Applications",
+            "degree": "Degree",
+            "year": "2020"
+          },
+          {
+            "institution": "Scope Global Skills University, Bhopal",
+            "degree": "Degree",
+            "year": "2020"
+          },
+          {
+            "institution": "Bachelor of Science, Mathematics",
+            "degree": "Degree",
+            "year": "2020"
+          }
+        ],
+        "skills": [
+          "Frontend — JavaScript",
+          "TypeScript",
+          "React.js",
+          "Next.js",
+          "HTML",
+          "CSS",
+          "Tailwind CSS",
+          "Bootstrap",
+          "Backend — Node.js",
+          "Express.js",
+          "Websockets",
+          "Firebase",
+          "RESTful API's",
+          "Database — MongoDB",
+          "MySQL",
+          "PostgreSQL",
+          "Cloud & Tools — AWS",
+          "Git & GitHub",
+          "CI/CD",
+          "Docker.",
+          "GitHub Copilot",
+          "Figma",
+          "Microservices",
+          "Shootorder Digital Marketing Agency⁠",
+          "Node.js",
+          "and JavaScript.",
+          "Deployed apps using Docker",
+          "GitHub Actions",
+          "and AWS EC2/S3 with CI/CD pipelines.",
+          "Collaborated in Agile teams"
+        ],
+        "projects": [
+          {
+            "name": "Oasis India – Fertility & Healthcare Platform⁠",
+            "description": "",
+            "tech": []
+          },
+          {
+            "name": "12/2025 – Present",
+            "description": "• Developed a large-scale fertility healthcare website using Next.js, JavaScript, and Tailwind CSS • Built and managed multiple SEO-optimized landing pages targeting different cities to",
+            "tech": [
+              "Next.js",
+              "JavaScript",
+              "Java",
+              "Tailwind",
+              "CSS"
+            ]
+          },
+          {
+            "name": "improve local search visibility",
+            "description": "• Implemented dynamic city-based routing and content rendering in Next.js • Designed and developed doctor listing pages with detailed profiles and specialties • Integrated patient reviews and testimonials to improve credibility and user trust • Created high-converting lead generation forms with proper validation and API integration • Ensured fast page load, SSR/SSG optimization, and improved Core Web Vitals • Followed mobile-first and responsive design for all devices",
+            "tech": [
+              "Next.js",
+              "Rust"
+            ]
+          },
+          {
+            "name": "Lekhajokha - Digital Credit Tracking System",
+            "description": "",
+            "tech": []
+          },
+          {
+            "name": "Tech Stack: React.js, Node.js, Express.js, MySQL,",
+            "description": "JWT.",
+            "tech": []
+          },
+          {
+            "name": "10/2024 – 11/2025",
+            "description": "• Developed a digital ledger system for retailers to manage customer credits and payments. • Implemented JWT authentication, profile management, and transaction history tracking. • Used MySQL triggers and stored procedures for automated balance calculations. • Designed a responsive dashboard with real-time, filterable transaction insights. • Integrated SMS and email reminders via third-party APIs to enhance payment follow-ups.",
+            "tech": [
+              "Git",
+              "MySQL"
+            ]
+          },
+          {
+            "name": "TP Bazaar – E-Commerce Platform",
+            "description": "",
+            "tech": []
+          },
+          {
+            "name": "12/2023 – 12/2024",
+            "description": "",
+            "tech": []
+          },
+          {
+            "name": "Tech Stack: React, Node.js, Express.js, MySQL,",
+            "description": "",
+            "tech": []
+          },
+          {
+            "name": "RazorPay.",
+            "description": "• Built a secure e-commerce platform with product catalog, cart, checkout, and order history. • Integrated Razorpay API for real-time payment processing and confirmations. • Developed an admin dashboard for managing products, orders, inventory, and users. • Used Tailwind CSS and efficient state management for responsive and high-performance UI. • Implemented JWT auth, form validations, and role-based access control.",
+            "tech": [
+              "CSS",
+              "Tailwind"
+            ]
+          }
+        ],
+        "certifications": [],
+        "languages": [],
+        "rawText": "Ahadinash Khan\nFULL STACK DEVELOPER\nahadinashhamza@gmail.com 9713155281 Bhopal, MP github-Ahadinash\nPROFESSIONAL SUMMARY\nFull Stack Developer with 2+ years of experience developing scalable web applications using\nJavaScript, React.js, Next.js, and Node.js. Skilled in MySQL, MongoDB, PostgreSQL, and AWS\n(EC2, S3, Amplify). Proficient in building responsive UIs, RESTful APIs, and optimizing\nperformance. Experienced with Git, Docker, and agile practices. Seeking innovative tech\nopportunities.\nSKILLS\nFrontend — JavaScript, TypeScript, React.js, Next.js, HTML, CSS, Tailwind CSS, Bootstrap,\nMUI, Framer-motion.\nBackend — Node.js, Express.js, Strapi, Websockets, Firebase, JWT/OAuth, RESTful API's, Third\nparty API's, PM2.\nDatabase — MongoDB, MySQL, PostgreSQL, PL/SQL.\nCloud & Tools — AWS, Vercel, Netlify, Railway, Git & GitHub, CI/CD, Docker.\nAI & Other Tools — VS Code, Cursor AI, Windsurf, Android Studio, GitHub Copilot, Figma,\nMicroservices, Razorpay, Twilio, Nodemailer, Dialogflow, ESLint, Postman, Thunder.\nPROFESSIONAL EXPERIENCE\nSenior Web Developer\n12/2025 – Present | Hyderabad\nShootorder Digital Marketing Agency⁠\n• Lead end-to-end development of dynamic and responsive websites and web applications\n• Translate UI/ UX designs into pixel-perfect, high-quality code\n• Ensure website performance, security, and SEO best practices\n• Develop reusable components and optimize applications for maximum speed and scalability\n• Stay updated with emerging web technologies and industry trends\n• Collaborate with cross-functional teams including designers, SEO, and marketing teams\nFull Stack Developer\n12/2023 – 11/2025 | Bhopal\nMicro Technologies\n• Built and maintained full-stack applications using React.js, Node.js, Express.js, and JavaScript.\n• Designed and optimized MySQL and MongoDB databases with secure JWT/OAuth2\nauthentication.\n• Integrated APIs like Twilio, Nodemailer, and documented/tested endpoints via Swagger and\nPostman.\n• Deployed apps using Docker, GitHub Actions, and AWS EC2/S3 with CI/CD pipelines.\n• Led 3 major projects: E-Commerce, Lekhajokha, and a Chat App.\n• Collaborated in Agile teams, followed clean code practices, and contributed to scalable\nbackend architectures.\nPROJECTS\nOasis India – Fertility & Healthcare Platform⁠\n12/2025 – Present\n• Developed a large-scale fertility healthcare website using Next.js, JavaScript, and Tailwind\nCSS\n• Built and managed multiple SEO-optimized landing pages targeting different cities to\nimprove local search visibility\n• Implemented dynamic city-based routing and content rendering in Next.js\n• Designed and developed doctor listing pages with detailed profiles and specialties\n• Integrated patient reviews and testimonials to improve credibility and user trust\n• Created high-converting lead generation forms with proper validation and API integration\n• Ensured fast page load, SSR/SSG optimization, and improved Core Web Vitals\n• Followed mobile-first and responsive design for all devices\nLekhajokha - Digital Credit Tracking System\nTech Stack: React.js, Node.js, Express.js, MySQL,\nJWT.\n10/2024 – 11/2025\n• Developed a digital ledger system for retailers to manage customer credits and payments.\n• Implemented JWT authentication, profile management, and transaction history tracking.\n• Used MySQL triggers and stored procedures for automated balance calculations.\n• Designed a responsive dashboard with real-time, filterable transaction insights.\n• Integrated SMS and email reminders via third-party APIs to enhance payment follow-ups.\nTP Bazaar – E-Commerce Platform\n12/2023 – 12/2024\nTech Stack: React, Node.js, Express.js, MySQL,\nRazorPay.\n• Built a secure e-commerce platform with product catalog, cart, checkout, and order history.\n• Integrated Razorpay API for real-time payment processing and confirmations.\n• Developed an admin dashboard for managing products, orders, inventory, and users.\n• Used Tailwind CSS and efficient state management for responsive and high-performance UI.\n• Implemented JWT auth, form validations, and role-based access control.\nEDUCATION\nMaster of Computer Applications\nScope Global Skills University, Bhopal\n07/2023 – 08/2025 | Bhopal\nBachelor of Science, Mathematics\nShaheed Bhagat Singh Government PG College\n08/2019 – 07/2022 | Pipariya\nLANGUAGES\nHindi English"
+      },
+      "analysisId": "10f9b4ee-676e-4048-b65e-3df3a4997dca",
+      "updatedAt": "2026-02-21T18:14:21.614Z"
+    },
+    {
+      "id": "12ff9705-315a-42ee-a497-7f429b4944e2",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "fileName": "Ahadinash-Khan-Resume-SO.pdf",
+      "uploadedAt": "2026-02-22T10:26:29.161Z",
+      "parsedData": {
+        "name": "",
+        "email": "ahadinashhamza@gmail.com",
+        "phone": "9713155281",
+        "location": "Bhopal, MP",
+        "summary": "",
+        "experience": [],
+        "education": [],
+        "skills": [],
+        "projects": [],
+        "certifications": [],
+        "languages": [],
+        "rawText": "Ahadinash Khan  FULL STACK DEVELOPER  ahadinashhamza@gmail.com   9713155281   Bhopal, MP   github-Ahadinash  PROFESSIONAL SUMMARY  Full Stack Developer with 2+ years of experience developing scalable web applications using JavaScript, React.js, Next.js, and Node.js. Skilled in MySQL, MongoDB, PostgreSQL, and AWS (EC2, S3, Amplify). Proficient in building responsive UIs, RESTful APIs, and optimizing performance. Experienced with Git, Docker, and agile practices. Seeking innovative tech opportunities.  SKILLS  Frontend   —   JavaScript ,   TypeScript ,   React.js ,   Next.js ,   HTML ,   CSS ,   Tailwind CSS , Bootstrap, MUI,   Framer-motion .  Backend   —   Node.js ,   Express.js , Strapi, Websockets, Firebase, JWT/OAuth, RESTful API's,   Third party API's,   PM2.  Database   —   MongoDB ,   MySQL ,   PostgreSQL , PL/SQL.  Cloud & Tools   —   AWS, Vercel, Netlify, Railway,   Git   &   GitHub ,   CI/CD ,   Docker .  AI & Other Tools   —   VS Code, Cursor AI , Windsurf, Android Studio, GitHub Copilot,   Figma ,  Microservices ,   Razorpay , Twilio, Nodemailer,   Dialogflow ,   ESLint, Postman , Thunder.  PROFESSIONAL EXPERIENCE  Senior   Web   Developer  Shootorder   Digital   Marketing   Agency  12/2025 – Present   |   Hyderabad  • Lead end-to-end development of dynamic and responsive websites and web applications  • Translate UI/ UX designs into pixel-perfect, high-quality code  • Ensure website performance, security, and SEO best practices  • Develop reusable components and optimize applications for maximum speed and scalability  • Stay updated with emerging web technologies and industry trends  • Collaborate with cross-functional teams including designers, SEO, and marketing teams  Full   Stack   Developer  Micro   Technologies  12/2023 – 11/2025   |   Bhopal  • Built and maintained full-stack applications using   React.js ,   Node.js ,   Express.js , and   JavaScript .  • Designed and optimized   MySQL   and   MongoDB   databases with secure   JWT/OAuth2  authentication.  • Integrated APIs like   Twilio ,   Nodemailer , and documented/tested endpoints via   Swagger   and  Postman .  • Deployed apps using   Docker ,   GitHub Actions , and   AWS EC2/S3   with CI/CD pipelines.  • Led 3 major projects:   E-Commerce ,   Lekhajokha , and a   Chat App .  • Collaborated in Agile teams, followed clean code practices, and contributed to scalable backend architectures.\nPROJECTS  Oasis   India   –   Fertility   &   Healthcare   Platform   12/2025 – Present  • Developed a   large-scale fertility healthcare website   using   Next.js, JavaScript, and Tailwind CSS  • Built and managed   multiple SEO-optimized landing pages   targeting   different cities   to improve local search visibility  • Implemented   dynamic city-based routing and content rendering   in Next.js  • Designed and developed   doctor listing pages   with detailed profiles and specialties  • Integrated   patient reviews and testimonials   to improve credibility and user trust  • Created   high-converting lead generation forms   with proper validation and API integration  • Ensured   fast page load, SSR/SSG optimization , and improved   Core Web Vitals  • Followed   mobile-first and responsive design   for all devices  Lekhajokha   -   Digital   Credit   Tracking   System  Tech   Stack:   React.js,   Node.js,   Express.js,   MySQL,  JWT.  10/2024 – 11/2025  • Developed a   digital ledger system   for retailers to manage customer credits and payments.  • Implemented   JWT authentication , profile management, and transaction history tracking.  • Used   MySQL triggers   and stored procedures for automated balance calculations.  • Designed a   responsive dashboard   with real-time, filterable transaction insights.  • Integrated   SMS and email reminders   via third-party APIs to enhance payment follow-ups.  TP   Bazaar   –   E-Commerce   Platform  Tech   Stack:   React,   Node.js,   Express.js,   MySQL,  RazorPay.  12/2023 – 12/2024  • Built a   secure e-commerce platform   with product catalog, cart, checkout, and order history.  • Integrated   Razorpay API   for real-time payment processing and confirmations.  • Developed an   admin dashboard   for managing products, orders, inventory, and users.  • Used   Tailwind CSS   and efficient state management for responsive and high-performance UI.  • Implemented   JWT auth , form validations, and   role-based access control .  EDUCATION  Master   of   Computer   Applications  Scope   Global   Skills   University,   Bhopal  07/2023 – 08/2025   |   Bhopal  Bachelor   of   Science,   Mathematics  Shaheed   Bhagat   Singh   Government   PG   College  08/2019 – 07/2022   |   Pipariya  LANGUAGES  Hindi   English\n"
+      },
+      "analysisId": "9b9b4711-a8ba-4568-ae2b-fccfcd89bc49",
+      "updatedAt": "2026-02-22T10:26:29.361Z"
+    },
+    {
+      "id": "b014d06f-a053-45aa-8f4f-b042833f3443",
+      "userId": "1652bc65-7623-46ad-be36-1fbb069457a1",
+      "fileName": "Ahadinash_-Khan_-CV.pdf",
+      "uploadedAt": "2026-02-22T10:27:06.609Z",
+      "parsedData": {
+        "name": "",
+        "email": "ahadinashhamza@gmail.com",
+        "phone": "9713155281",
+        "location": "Bhopal, MP",
+        "summary": "",
+        "experience": [],
+        "education": [],
+        "skills": [],
+        "projects": [],
+        "certifications": [],
+        "languages": [],
+        "rawText": "Ahadinash Khan  FULL STACK DEVELOPER  ahadinashhamza@gmail.com   9713155281   Bhopal, MP   github-Ahadinash   linkdin-Ahadinash  PROFESSIONAL SUMMARY  Full Stack Developer with 2+ years of experience developing scalable web applications using JavaScript, React.js, Next.js, and Node.js. Skilled in MySQL, MongoDB, PostgreSQL, and AWS (EC2, S3, Amplify). Proficient in building responsive UIs, RESTful APIs, and optimizing performance. Experienced with Git, Docker, and agile practices. Seeking innovative tech opportunities.  SKILLS  Frontend   —   JavaScript ,   TypeScript ,   React.js ,   Next.js ,   HTML ,   CSS ,   Tailwind CSS , Bootstrap, MUI,   Framar-motion .  Backend   —   Node.js ,   Express.js , Strapi, Firebase, JWT/OAuth, RESTful API's,   Third party API's .  Database   —   MongoDB ,   MySQL ,   PostgreSQL , PL/SQL.  Cloud & Tools   —   AWS ( EC2 ,   S3,   Amplify ), Vercel, Netlify, Railway,   Git   &   GitHub ,   CI/CD ,   Docker .  AI & Other Tools   —   Cursor AI , GitHub Copilot,   Figma ,   Microservices ,   Razorpay , Twilio, Nodemailer,   Dialogflow ,  ESLint, Postman , Thunder.  PROFESSIONAL EXPERIENCE  Full   Stack   Developer  Micro   Technologies  • Built and maintained full-stack applications using   React.js ,   Node.js ,   Express.js , and   JavaScript .  • Designed and optimized   MySQL   and   MongoDB   databases with secure   JWT/OAuth2   authentication.  • Integrated APIs like   Twilio ,   Nodemailer , and documented/tested endpoints via   Swagger   and   Postman .  • Deployed apps using   Docker ,   GitHub Actions , and   AWS EC2/S3   with CI/CD pipelines.  • Led 4 major projects:   E-Commerce ,   Lekhajokha ,   Edutech LMS , and   ChatFlix .  • Collaborated in Agile teams, followed clean code practices, and contributed to scalable backend architectures.  PROJECTS  Lekhajokha   -   Digital   Ledger   &   Credit   Tracking   System  Tech   Stack:   React.js,   Node.js,   Express.js,   MySQL,   JWT,   Tailwind   CSS  • Developed a   digital ledger system   for retailers to manage customer credits and payments.  • Implemented   JWT authentication , profile management, and transaction history tracking.  • Used   MySQL triggers   and stored procedures for automated balance calculations.  • Designed a   responsive dashboard   with real-time, filterable transaction insights.  • Integrated   SMS and email reminders   via third-party APIs to enhance payment follow-ups.  EduTech   -   Learning   Management   System   (LMS)  Tech   Stack:   React.js,   Node.js,   Express.js,   MongoDB,   MySQL,   Cloudinary,   JWT,   Tailwind   CSS  • Built a   role-based LMS   for Admins, Instructors, and Students with user and course management.  • Enabled   course creation , scheduling, content sharing, assignments, and quizzes.  • Implemented   JWT authentication , protected routes, and role-specific dashboards.  • Integrated   Cloudinary   for secure media uploads and used   MongoDB/MySQL   for dynamic data handling.  • Designed a   responsive UI   with   Tailwind CSS   for smooth user experience across all devices.  ChatFlix   -   Real-Time   Chat   App  Tech   Stack:   React.js,   Node.js,   Express.js,   Socket.IO,   MongoDB,   JWT,   Tailwind   CSS,   AWS   EC2  • Built a   real-time chat app   with   one-to-one   and   group messaging   using   Socket.IO .  • Implemented   JWT auth , typing indicators, and   media sharing   with chat history in   MongoDB .  • Designed a responsive UI with   React   and   Tailwind CSS .  • Deployed on   AWS EC2   with secure backend APIs. 05/2023 – Present   |   Bhopal ahadinashhamza@gmail.com\nShopSphere   –   E-Commerce   Platform   with   RazorPay   Integration  Tech   Stack:   React.js,   Node.js,   Express.js,   MySQL,   RazorPay,   Tailwind   CSS  • Built a   secure e-commerce platform   with product catalog, cart, checkout, and order history.  • Integrated   Razorpay API   for real-time payment processing and confirmations.  • Developed an   admin dashboard   for managing products, orders, inventory, and users.  • Used   Tailwind CSS   and efficient state management for responsive and high-performance UI.  • Implemented   JWT auth , form validations, and   role-based access control .  EDUCATION  Master   of   Computer   Applications  Scope   Global   Skills   University,   Bhopal  Bachelor   of   Science,   Mathematics  Shaheed   Bhagat   Singh   Government   PG   College  LANGUAGES  Hindi   English 07/2023 – Present   |   Bhopal 08/2019 – 07/2022   |   Pipariya ahadinashhamza@gmail.com\n"
+      },
+      "analysisId": "275c465f-ea45-4530-b44c-07f8119b10c1",
+      "updatedAt": "2026-02-22T10:27:06.646Z"
+    }
+  ]
+}

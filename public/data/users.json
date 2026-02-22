@@ -1,0 +1,3574 @@
+{
+  "users": [
+    {
+      "id": "u-seed-1",
+      "name": "Sarah Chen #1",
+      "username": "dev_expert_1",
+      "email": "expert1@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-1",
+      "avgScore": 91,
+      "interviewCount": 35,
+      "createdAt": "2026-02-21T18:47:58.384Z"
+    },
+    {
+      "id": "u-seed-2",
+      "name": "Dmitry Ivanov #2",
+      "username": "dev_expert_2",
+      "email": "expert2@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-2",
+      "avgScore": 87,
+      "interviewCount": 49,
+      "createdAt": "2026-02-21T18:47:58.434Z"
+    },
+    {
+      "id": "u-seed-3",
+      "name": "Priya Sharma #3",
+      "username": "dev_expert_3",
+      "email": "expert3@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-3",
+      "avgScore": 89,
+      "interviewCount": 44,
+      "createdAt": "2026-02-21T18:47:58.434Z"
+    },
+    {
+      "id": "u-seed-4",
+      "name": "Jordan Smith #4",
+      "username": "dev_expert_4",
+      "email": "expert4@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-4",
+      "avgScore": 81,
+      "interviewCount": 17,
+      "createdAt": "2026-02-21T18:47:58.434Z"
+    },
+    {
+      "id": "u-seed-5",
+      "name": "Alex Rivera #5",
+      "username": "dev_expert_5",
+      "email": "expert5@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-5",
+      "avgScore": 94,
+      "interviewCount": 12,
+      "createdAt": "2026-02-21T18:47:58.434Z"
+    },
+    {
+      "id": "u-seed-6",
+      "name": "Sarah Chen #6",
+      "username": "dev_expert_6",
+      "email": "expert6@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-6",
+      "avgScore": 90,
+      "interviewCount": 18,
+      "createdAt": "2026-02-21T18:47:58.434Z"
+    },
+    {
+      "id": "u-seed-7",
+      "name": "Dmitry Ivanov #7",
+      "username": "dev_expert_7",
+      "email": "expert7@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-7",
+      "avgScore": 91,
+      "interviewCount": 10,
+      "createdAt": "2026-02-21T18:47:58.434Z"
+    },
+    {
+      "id": "u-seed-8",
+      "name": "Priya Sharma #8",
+      "username": "dev_expert_8",
+      "email": "expert8@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-8",
+      "avgScore": 87,
+      "interviewCount": 23,
+      "createdAt": "2026-02-21T18:47:58.434Z"
+    },
+    {
+      "id": "u-seed-9",
+      "name": "Jordan Smith #9",
+      "username": "dev_expert_9",
+      "email": "expert9@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-9",
+      "avgScore": 83,
+      "interviewCount": 13,
+      "createdAt": "2026-02-21T18:47:58.434Z"
+    },
+    {
+      "id": "u-seed-10",
+      "name": "Alex Rivera #10",
+      "username": "dev_expert_10",
+      "email": "expert10@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-10",
+      "avgScore": 82,
+      "interviewCount": 22,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-11",
+      "name": "Sarah Chen #11",
+      "username": "dev_expert_11",
+      "email": "expert11@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-11",
+      "avgScore": 90,
+      "interviewCount": 46,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-12",
+      "name": "Dmitry Ivanov #12",
+      "username": "dev_expert_12",
+      "email": "expert12@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-12",
+      "avgScore": 81,
+      "interviewCount": 48,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-13",
+      "name": "Priya Sharma #13",
+      "username": "dev_expert_13",
+      "email": "expert13@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-13",
+      "avgScore": 88,
+      "interviewCount": 42,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-14",
+      "name": "Jordan Smith #14",
+      "username": "dev_expert_14",
+      "email": "expert14@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-14",
+      "avgScore": 82,
+      "interviewCount": 46,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-15",
+      "name": "Alex Rivera #15",
+      "username": "dev_expert_15",
+      "email": "expert15@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-15",
+      "avgScore": 79,
+      "interviewCount": 10,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-16",
+      "name": "Sarah Chen #16",
+      "username": "dev_expert_16",
+      "email": "expert16@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-16",
+      "avgScore": 78,
+      "interviewCount": 25,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-17",
+      "name": "Dmitry Ivanov #17",
+      "username": "dev_expert_17",
+      "email": "expert17@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-17",
+      "avgScore": 86,
+      "interviewCount": 19,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-18",
+      "name": "Priya Sharma #18",
+      "username": "dev_expert_18",
+      "email": "expert18@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-18",
+      "avgScore": 89,
+      "interviewCount": 20,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-19",
+      "name": "Jordan Smith #19",
+      "username": "dev_expert_19",
+      "email": "expert19@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-19",
+      "avgScore": 75,
+      "interviewCount": 24,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-20",
+      "name": "Alex Rivera #20",
+      "username": "dev_expert_20",
+      "email": "expert20@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-20",
+      "avgScore": 77,
+      "interviewCount": 18,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-21",
+      "name": "Sarah Chen #21",
+      "username": "dev_expert_21",
+      "email": "expert21@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-21",
+      "avgScore": 92,
+      "interviewCount": 49,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-22",
+      "name": "Dmitry Ivanov #22",
+      "username": "dev_expert_22",
+      "email": "expert22@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-22",
+      "avgScore": 76,
+      "interviewCount": 38,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-23",
+      "name": "Priya Sharma #23",
+      "username": "dev_expert_23",
+      "email": "expert23@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-23",
+      "avgScore": 76,
+      "interviewCount": 30,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-24",
+      "name": "Jordan Smith #24",
+      "username": "dev_expert_24",
+      "email": "expert24@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-24",
+      "avgScore": 84,
+      "interviewCount": 28,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-25",
+      "name": "Alex Rivera #25",
+      "username": "dev_expert_25",
+      "email": "expert25@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-25",
+      "avgScore": 91,
+      "interviewCount": 23,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-26",
+      "name": "Sarah Chen #26",
+      "username": "dev_expert_26",
+      "email": "expert26@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-26",
+      "avgScore": 81,
+      "interviewCount": 14,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-27",
+      "name": "Dmitry Ivanov #27",
+      "username": "dev_expert_27",
+      "email": "expert27@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-27",
+      "avgScore": 89,
+      "interviewCount": 10,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-28",
+      "name": "Priya Sharma #28",
+      "username": "dev_expert_28",
+      "email": "expert28@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-28",
+      "avgScore": 76,
+      "interviewCount": 26,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-29",
+      "name": "Jordan Smith #29",
+      "username": "dev_expert_29",
+      "email": "expert29@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-29",
+      "avgScore": 91,
+      "interviewCount": 47,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-30",
+      "name": "Alex Rivera #30",
+      "username": "dev_expert_30",
+      "email": "expert30@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-30",
+      "avgScore": 79,
+      "interviewCount": 36,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-31",
+      "name": "Sarah Chen #31",
+      "username": "dev_expert_31",
+      "email": "expert31@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-31",
+      "avgScore": 93,
+      "interviewCount": 26,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-32",
+      "name": "Dmitry Ivanov #32",
+      "username": "dev_expert_32",
+      "email": "expert32@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-32",
+      "avgScore": 94,
+      "interviewCount": 18,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-33",
+      "name": "Priya Sharma #33",
+      "username": "dev_expert_33",
+      "email": "expert33@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-33",
+      "avgScore": 77,
+      "interviewCount": 39,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-34",
+      "name": "Jordan Smith #34",
+      "username": "dev_expert_34",
+      "email": "expert34@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-34",
+      "avgScore": 85,
+      "interviewCount": 49,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-35",
+      "name": "Alex Rivera #35",
+      "username": "dev_expert_35",
+      "email": "expert35@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-35",
+      "avgScore": 89,
+      "interviewCount": 13,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-36",
+      "name": "Sarah Chen #36",
+      "username": "dev_expert_36",
+      "email": "expert36@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-36",
+      "avgScore": 84,
+      "interviewCount": 19,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-37",
+      "name": "Dmitry Ivanov #37",
+      "username": "dev_expert_37",
+      "email": "expert37@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-37",
+      "avgScore": 77,
+      "interviewCount": 34,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-38",
+      "name": "Priya Sharma #38",
+      "username": "dev_expert_38",
+      "email": "expert38@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-38",
+      "avgScore": 85,
+      "interviewCount": 10,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-39",
+      "name": "Jordan Smith #39",
+      "username": "dev_expert_39",
+      "email": "expert39@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-39",
+      "avgScore": 86,
+      "interviewCount": 31,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-40",
+      "name": "Alex Rivera #40",
+      "username": "dev_expert_40",
+      "email": "expert40@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-40",
+      "avgScore": 82,
+      "interviewCount": 14,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-41",
+      "name": "Sarah Chen #41",
+      "username": "dev_expert_41",
+      "email": "expert41@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-41",
+      "avgScore": 85,
+      "interviewCount": 20,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-42",
+      "name": "Dmitry Ivanov #42",
+      "username": "dev_expert_42",
+      "email": "expert42@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-42",
+      "avgScore": 81,
+      "interviewCount": 15,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-43",
+      "name": "Priya Sharma #43",
+      "username": "dev_expert_43",
+      "email": "expert43@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-43",
+      "avgScore": 90,
+      "interviewCount": 36,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-44",
+      "name": "Jordan Smith #44",
+      "username": "dev_expert_44",
+      "email": "expert44@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-44",
+      "avgScore": 87,
+      "interviewCount": 26,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-45",
+      "name": "Alex Rivera #45",
+      "username": "dev_expert_45",
+      "email": "expert45@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-45",
+      "avgScore": 78,
+      "interviewCount": 15,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-46",
+      "name": "Sarah Chen #46",
+      "username": "dev_expert_46",
+      "email": "expert46@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-46",
+      "avgScore": 92,
+      "interviewCount": 33,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-47",
+      "name": "Dmitry Ivanov #47",
+      "username": "dev_expert_47",
+      "email": "expert47@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-47",
+      "avgScore": 91,
+      "interviewCount": 47,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-48",
+      "name": "Priya Sharma #48",
+      "username": "dev_expert_48",
+      "email": "expert48@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-48",
+      "avgScore": 75,
+      "interviewCount": 44,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-49",
+      "name": "Jordan Smith #49",
+      "username": "dev_expert_49",
+      "email": "expert49@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-49",
+      "avgScore": 75,
+      "interviewCount": 19,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-50",
+      "name": "Alex Rivera #50",
+      "username": "dev_expert_50",
+      "email": "expert50@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-50",
+      "avgScore": 93,
+      "interviewCount": 34,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-51",
+      "name": "Sarah Chen #51",
+      "username": "dev_expert_51",
+      "email": "expert51@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-51",
+      "avgScore": 77,
+      "interviewCount": 16,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-52",
+      "name": "Dmitry Ivanov #52",
+      "username": "dev_expert_52",
+      "email": "expert52@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-52",
+      "avgScore": 87,
+      "interviewCount": 40,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-53",
+      "name": "Priya Sharma #53",
+      "username": "dev_expert_53",
+      "email": "expert53@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-53",
+      "avgScore": 87,
+      "interviewCount": 41,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-54",
+      "name": "Jordan Smith #54",
+      "username": "dev_expert_54",
+      "email": "expert54@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-54",
+      "avgScore": 94,
+      "interviewCount": 24,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-55",
+      "name": "Alex Rivera #55",
+      "username": "dev_expert_55",
+      "email": "expert55@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-55",
+      "avgScore": 78,
+      "interviewCount": 40,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-56",
+      "name": "Sarah Chen #56",
+      "username": "dev_expert_56",
+      "email": "expert56@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-56",
+      "avgScore": 83,
+      "interviewCount": 18,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-57",
+      "name": "Dmitry Ivanov #57",
+      "username": "dev_expert_57",
+      "email": "expert57@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-57",
+      "avgScore": 82,
+      "interviewCount": 10,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-58",
+      "name": "Priya Sharma #58",
+      "username": "dev_expert_58",
+      "email": "expert58@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-58",
+      "avgScore": 86,
+      "interviewCount": 33,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-59",
+      "name": "Jordan Smith #59",
+      "username": "dev_expert_59",
+      "email": "expert59@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-59",
+      "avgScore": 86,
+      "interviewCount": 29,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-60",
+      "name": "Alex Rivera #60",
+      "username": "dev_expert_60",
+      "email": "expert60@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-60",
+      "avgScore": 77,
+      "interviewCount": 20,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-61",
+      "name": "Sarah Chen #61",
+      "username": "dev_expert_61",
+      "email": "expert61@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-61",
+      "avgScore": 78,
+      "interviewCount": 11,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-62",
+      "name": "Dmitry Ivanov #62",
+      "username": "dev_expert_62",
+      "email": "expert62@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-62",
+      "avgScore": 86,
+      "interviewCount": 29,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-63",
+      "name": "Priya Sharma #63",
+      "username": "dev_expert_63",
+      "email": "expert63@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-63",
+      "avgScore": 78,
+      "interviewCount": 41,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-64",
+      "name": "Jordan Smith #64",
+      "username": "dev_expert_64",
+      "email": "expert64@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-64",
+      "avgScore": 91,
+      "interviewCount": 27,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-65",
+      "name": "Alex Rivera #65",
+      "username": "dev_expert_65",
+      "email": "expert65@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-65",
+      "avgScore": 80,
+      "interviewCount": 46,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-66",
+      "name": "Sarah Chen #66",
+      "username": "dev_expert_66",
+      "email": "expert66@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-66",
+      "avgScore": 88,
+      "interviewCount": 10,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-67",
+      "name": "Dmitry Ivanov #67",
+      "username": "dev_expert_67",
+      "email": "expert67@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-67",
+      "avgScore": 87,
+      "interviewCount": 10,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-68",
+      "name": "Priya Sharma #68",
+      "username": "dev_expert_68",
+      "email": "expert68@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-68",
+      "avgScore": 78,
+      "interviewCount": 43,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-69",
+      "name": "Jordan Smith #69",
+      "username": "dev_expert_69",
+      "email": "expert69@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-69",
+      "avgScore": 76,
+      "interviewCount": 36,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-70",
+      "name": "Alex Rivera #70",
+      "username": "dev_expert_70",
+      "email": "expert70@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-70",
+      "avgScore": 90,
+      "interviewCount": 40,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-71",
+      "name": "Sarah Chen #71",
+      "username": "dev_expert_71",
+      "email": "expert71@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-71",
+      "avgScore": 85,
+      "interviewCount": 36,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-72",
+      "name": "Dmitry Ivanov #72",
+      "username": "dev_expert_72",
+      "email": "expert72@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-72",
+      "avgScore": 78,
+      "interviewCount": 42,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-73",
+      "name": "Priya Sharma #73",
+      "username": "dev_expert_73",
+      "email": "expert73@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-73",
+      "avgScore": 94,
+      "interviewCount": 38,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-74",
+      "name": "Jordan Smith #74",
+      "username": "dev_expert_74",
+      "email": "expert74@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-74",
+      "avgScore": 83,
+      "interviewCount": 39,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-75",
+      "name": "Alex Rivera #75",
+      "username": "dev_expert_75",
+      "email": "expert75@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-75",
+      "avgScore": 84,
+      "interviewCount": 27,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-76",
+      "name": "Sarah Chen #76",
+      "username": "dev_expert_76",
+      "email": "expert76@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-76",
+      "avgScore": 94,
+      "interviewCount": 27,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-77",
+      "name": "Dmitry Ivanov #77",
+      "username": "dev_expert_77",
+      "email": "expert77@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-77",
+      "avgScore": 93,
+      "interviewCount": 23,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-78",
+      "name": "Priya Sharma #78",
+      "username": "dev_expert_78",
+      "email": "expert78@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-78",
+      "avgScore": 82,
+      "interviewCount": 46,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-79",
+      "name": "Jordan Smith #79",
+      "username": "dev_expert_79",
+      "email": "expert79@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-79",
+      "avgScore": 84,
+      "interviewCount": 21,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-80",
+      "name": "Alex Rivera #80",
+      "username": "dev_expert_80",
+      "email": "expert80@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-80",
+      "avgScore": 76,
+      "interviewCount": 24,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-81",
+      "name": "Sarah Chen #81",
+      "username": "dev_expert_81",
+      "email": "expert81@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-81",
+      "avgScore": 84,
+      "interviewCount": 26,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-82",
+      "name": "Dmitry Ivanov #82",
+      "username": "dev_expert_82",
+      "email": "expert82@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-82",
+      "avgScore": 91,
+      "interviewCount": 22,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-83",
+      "name": "Priya Sharma #83",
+      "username": "dev_expert_83",
+      "email": "expert83@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-83",
+      "avgScore": 88,
+      "interviewCount": 13,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-84",
+      "name": "Jordan Smith #84",
+      "username": "dev_expert_84",
+      "email": "expert84@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-84",
+      "avgScore": 82,
+      "interviewCount": 32,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-85",
+      "name": "Alex Rivera #85",
+      "username": "dev_expert_85",
+      "email": "expert85@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-85",
+      "avgScore": 90,
+      "interviewCount": 18,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-86",
+      "name": "Sarah Chen #86",
+      "username": "dev_expert_86",
+      "email": "expert86@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-86",
+      "avgScore": 91,
+      "interviewCount": 26,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-87",
+      "name": "Dmitry Ivanov #87",
+      "username": "dev_expert_87",
+      "email": "expert87@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-87",
+      "avgScore": 89,
+      "interviewCount": 16,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-88",
+      "name": "Priya Sharma #88",
+      "username": "dev_expert_88",
+      "email": "expert88@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-88",
+      "avgScore": 84,
+      "interviewCount": 25,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-89",
+      "name": "Jordan Smith #89",
+      "username": "dev_expert_89",
+      "email": "expert89@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-89",
+      "avgScore": 92,
+      "interviewCount": 25,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-90",
+      "name": "Alex Rivera #90",
+      "username": "dev_expert_90",
+      "email": "expert90@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-90",
+      "avgScore": 80,
+      "interviewCount": 29,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-91",
+      "name": "Sarah Chen #91",
+      "username": "dev_expert_91",
+      "email": "expert91@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-91",
+      "avgScore": 91,
+      "interviewCount": 42,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-92",
+      "name": "Dmitry Ivanov #92",
+      "username": "dev_expert_92",
+      "email": "expert92@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-92",
+      "avgScore": 84,
+      "interviewCount": 12,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-93",
+      "name": "Priya Sharma #93",
+      "username": "dev_expert_93",
+      "email": "expert93@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-93",
+      "avgScore": 80,
+      "interviewCount": 23,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-94",
+      "name": "Jordan Smith #94",
+      "username": "dev_expert_94",
+      "email": "expert94@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-94",
+      "avgScore": 92,
+      "interviewCount": 46,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-95",
+      "name": "Alex Rivera #95",
+      "username": "dev_expert_95",
+      "email": "expert95@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-95",
+      "avgScore": 78,
+      "interviewCount": 27,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-96",
+      "name": "Sarah Chen #96",
+      "username": "dev_expert_96",
+      "email": "expert96@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-96",
+      "avgScore": 76,
+      "interviewCount": 11,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-97",
+      "name": "Dmitry Ivanov #97",
+      "username": "dev_expert_97",
+      "email": "expert97@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-97",
+      "avgScore": 83,
+      "interviewCount": 31,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-98",
+      "name": "Priya Sharma #98",
+      "username": "dev_expert_98",
+      "email": "expert98@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-98",
+      "avgScore": 76,
+      "interviewCount": 28,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-99",
+      "name": "Jordan Smith #99",
+      "username": "dev_expert_99",
+      "email": "expert99@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-99",
+      "avgScore": 91,
+      "interviewCount": 45,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-100",
+      "name": "Alex Rivera #100",
+      "username": "dev_expert_100",
+      "email": "expert100@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-100",
+      "avgScore": 81,
+      "interviewCount": 44,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-101",
+      "name": "Sarah Chen #101",
+      "username": "dev_expert_101",
+      "email": "expert101@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-101",
+      "avgScore": 79,
+      "interviewCount": 41,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-102",
+      "name": "Dmitry Ivanov #102",
+      "username": "dev_expert_102",
+      "email": "expert102@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-102",
+      "avgScore": 75,
+      "interviewCount": 12,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-103",
+      "name": "Priya Sharma #103",
+      "username": "dev_expert_103",
+      "email": "expert103@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-103",
+      "avgScore": 91,
+      "interviewCount": 40,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-104",
+      "name": "Jordan Smith #104",
+      "username": "dev_expert_104",
+      "email": "expert104@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-104",
+      "avgScore": 87,
+      "interviewCount": 18,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-105",
+      "name": "Alex Rivera #105",
+      "username": "dev_expert_105",
+      "email": "expert105@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-105",
+      "avgScore": 82,
+      "interviewCount": 28,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-106",
+      "name": "Sarah Chen #106",
+      "username": "dev_expert_106",
+      "email": "expert106@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-106",
+      "avgScore": 94,
+      "interviewCount": 44,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-107",
+      "name": "Dmitry Ivanov #107",
+      "username": "dev_expert_107",
+      "email": "expert107@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-107",
+      "avgScore": 78,
+      "interviewCount": 18,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-108",
+      "name": "Priya Sharma #108",
+      "username": "dev_expert_108",
+      "email": "expert108@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-108",
+      "avgScore": 92,
+      "interviewCount": 15,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-109",
+      "name": "Jordan Smith #109",
+      "username": "dev_expert_109",
+      "email": "expert109@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-109",
+      "avgScore": 75,
+      "interviewCount": 28,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-110",
+      "name": "Alex Rivera #110",
+      "username": "dev_expert_110",
+      "email": "expert110@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-110",
+      "avgScore": 79,
+      "interviewCount": 12,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-111",
+      "name": "Sarah Chen #111",
+      "username": "dev_expert_111",
+      "email": "expert111@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-111",
+      "avgScore": 79,
+      "interviewCount": 41,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-112",
+      "name": "Dmitry Ivanov #112",
+      "username": "dev_expert_112",
+      "email": "expert112@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-112",
+      "avgScore": 93,
+      "interviewCount": 44,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-113",
+      "name": "Priya Sharma #113",
+      "username": "dev_expert_113",
+      "email": "expert113@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-113",
+      "avgScore": 79,
+      "interviewCount": 44,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-114",
+      "name": "Jordan Smith #114",
+      "username": "dev_expert_114",
+      "email": "expert114@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-114",
+      "avgScore": 90,
+      "interviewCount": 25,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-115",
+      "name": "Alex Rivera #115",
+      "username": "dev_expert_115",
+      "email": "expert115@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-115",
+      "avgScore": 92,
+      "interviewCount": 32,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-116",
+      "name": "Sarah Chen #116",
+      "username": "dev_expert_116",
+      "email": "expert116@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-116",
+      "avgScore": 76,
+      "interviewCount": 28,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-117",
+      "name": "Dmitry Ivanov #117",
+      "username": "dev_expert_117",
+      "email": "expert117@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-117",
+      "avgScore": 94,
+      "interviewCount": 44,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-118",
+      "name": "Priya Sharma #118",
+      "username": "dev_expert_118",
+      "email": "expert118@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-118",
+      "avgScore": 75,
+      "interviewCount": 21,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-119",
+      "name": "Jordan Smith #119",
+      "username": "dev_expert_119",
+      "email": "expert119@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-119",
+      "avgScore": 91,
+      "interviewCount": 31,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-120",
+      "name": "Alex Rivera #120",
+      "username": "dev_expert_120",
+      "email": "expert120@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-120",
+      "avgScore": 76,
+      "interviewCount": 48,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-121",
+      "name": "Sarah Chen #121",
+      "username": "dev_expert_121",
+      "email": "expert121@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-121",
+      "avgScore": 76,
+      "interviewCount": 10,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-122",
+      "name": "Dmitry Ivanov #122",
+      "username": "dev_expert_122",
+      "email": "expert122@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-122",
+      "avgScore": 79,
+      "interviewCount": 49,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-123",
+      "name": "Priya Sharma #123",
+      "username": "dev_expert_123",
+      "email": "expert123@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-123",
+      "avgScore": 90,
+      "interviewCount": 25,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-124",
+      "name": "Jordan Smith #124",
+      "username": "dev_expert_124",
+      "email": "expert124@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-124",
+      "avgScore": 88,
+      "interviewCount": 13,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-125",
+      "name": "Alex Rivera #125",
+      "username": "dev_expert_125",
+      "email": "expert125@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-125",
+      "avgScore": 83,
+      "interviewCount": 33,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-126",
+      "name": "Sarah Chen #126",
+      "username": "dev_expert_126",
+      "email": "expert126@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-126",
+      "avgScore": 84,
+      "interviewCount": 28,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-127",
+      "name": "Dmitry Ivanov #127",
+      "username": "dev_expert_127",
+      "email": "expert127@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-127",
+      "avgScore": 89,
+      "interviewCount": 26,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-128",
+      "name": "Priya Sharma #128",
+      "username": "dev_expert_128",
+      "email": "expert128@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-128",
+      "avgScore": 93,
+      "interviewCount": 17,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-129",
+      "name": "Jordan Smith #129",
+      "username": "dev_expert_129",
+      "email": "expert129@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-129",
+      "avgScore": 78,
+      "interviewCount": 10,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-130",
+      "name": "Alex Rivera #130",
+      "username": "dev_expert_130",
+      "email": "expert130@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-130",
+      "avgScore": 80,
+      "interviewCount": 34,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-131",
+      "name": "Sarah Chen #131",
+      "username": "dev_expert_131",
+      "email": "expert131@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-131",
+      "avgScore": 90,
+      "interviewCount": 41,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-132",
+      "name": "Dmitry Ivanov #132",
+      "username": "dev_expert_132",
+      "email": "expert132@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-132",
+      "avgScore": 78,
+      "interviewCount": 33,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-133",
+      "name": "Priya Sharma #133",
+      "username": "dev_expert_133",
+      "email": "expert133@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-133",
+      "avgScore": 84,
+      "interviewCount": 42,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-134",
+      "name": "Jordan Smith #134",
+      "username": "dev_expert_134",
+      "email": "expert134@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-134",
+      "avgScore": 78,
+      "interviewCount": 42,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-135",
+      "name": "Alex Rivera #135",
+      "username": "dev_expert_135",
+      "email": "expert135@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-135",
+      "avgScore": 92,
+      "interviewCount": 30,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-136",
+      "name": "Sarah Chen #136",
+      "username": "dev_expert_136",
+      "email": "expert136@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-136",
+      "avgScore": 82,
+      "interviewCount": 35,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-137",
+      "name": "Dmitry Ivanov #137",
+      "username": "dev_expert_137",
+      "email": "expert137@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-137",
+      "avgScore": 83,
+      "interviewCount": 25,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-138",
+      "name": "Priya Sharma #138",
+      "username": "dev_expert_138",
+      "email": "expert138@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-138",
+      "avgScore": 79,
+      "interviewCount": 18,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-139",
+      "name": "Jordan Smith #139",
+      "username": "dev_expert_139",
+      "email": "expert139@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-139",
+      "avgScore": 80,
+      "interviewCount": 46,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-140",
+      "name": "Alex Rivera #140",
+      "username": "dev_expert_140",
+      "email": "expert140@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-140",
+      "avgScore": 76,
+      "interviewCount": 22,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-141",
+      "name": "Sarah Chen #141",
+      "username": "dev_expert_141",
+      "email": "expert141@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-141",
+      "avgScore": 81,
+      "interviewCount": 47,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-142",
+      "name": "Dmitry Ivanov #142",
+      "username": "dev_expert_142",
+      "email": "expert142@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-142",
+      "avgScore": 90,
+      "interviewCount": 43,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-143",
+      "name": "Priya Sharma #143",
+      "username": "dev_expert_143",
+      "email": "expert143@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-143",
+      "avgScore": 85,
+      "interviewCount": 23,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-144",
+      "name": "Jordan Smith #144",
+      "username": "dev_expert_144",
+      "email": "expert144@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-144",
+      "avgScore": 87,
+      "interviewCount": 44,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-145",
+      "name": "Alex Rivera #145",
+      "username": "dev_expert_145",
+      "email": "expert145@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-145",
+      "avgScore": 76,
+      "interviewCount": 32,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-146",
+      "name": "Sarah Chen #146",
+      "username": "dev_expert_146",
+      "email": "expert146@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-146",
+      "avgScore": 82,
+      "interviewCount": 48,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-147",
+      "name": "Dmitry Ivanov #147",
+      "username": "dev_expert_147",
+      "email": "expert147@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-147",
+      "avgScore": 83,
+      "interviewCount": 12,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-148",
+      "name": "Priya Sharma #148",
+      "username": "dev_expert_148",
+      "email": "expert148@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-148",
+      "avgScore": 83,
+      "interviewCount": 44,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-149",
+      "name": "Jordan Smith #149",
+      "username": "dev_expert_149",
+      "email": "expert149@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-149",
+      "avgScore": 93,
+      "interviewCount": 44,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-150",
+      "name": "Alex Rivera #150",
+      "username": "dev_expert_150",
+      "email": "expert150@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-150",
+      "avgScore": 92,
+      "interviewCount": 28,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-151",
+      "name": "Sarah Chen #151",
+      "username": "dev_expert_151",
+      "email": "expert151@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-151",
+      "avgScore": 89,
+      "interviewCount": 27,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-152",
+      "name": "Dmitry Ivanov #152",
+      "username": "dev_expert_152",
+      "email": "expert152@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-152",
+      "avgScore": 80,
+      "interviewCount": 37,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-153",
+      "name": "Priya Sharma #153",
+      "username": "dev_expert_153",
+      "email": "expert153@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-153",
+      "avgScore": 91,
+      "interviewCount": 47,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-154",
+      "name": "Jordan Smith #154",
+      "username": "dev_expert_154",
+      "email": "expert154@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-154",
+      "avgScore": 91,
+      "interviewCount": 37,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-155",
+      "name": "Alex Rivera #155",
+      "username": "dev_expert_155",
+      "email": "expert155@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-155",
+      "avgScore": 85,
+      "interviewCount": 47,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-156",
+      "name": "Sarah Chen #156",
+      "username": "dev_expert_156",
+      "email": "expert156@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-156",
+      "avgScore": 91,
+      "interviewCount": 22,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-157",
+      "name": "Dmitry Ivanov #157",
+      "username": "dev_expert_157",
+      "email": "expert157@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-157",
+      "avgScore": 77,
+      "interviewCount": 43,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-158",
+      "name": "Priya Sharma #158",
+      "username": "dev_expert_158",
+      "email": "expert158@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-158",
+      "avgScore": 87,
+      "interviewCount": 31,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-159",
+      "name": "Jordan Smith #159",
+      "username": "dev_expert_159",
+      "email": "expert159@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-159",
+      "avgScore": 93,
+      "interviewCount": 30,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-160",
+      "name": "Alex Rivera #160",
+      "username": "dev_expert_160",
+      "email": "expert160@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-160",
+      "avgScore": 83,
+      "interviewCount": 34,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-161",
+      "name": "Sarah Chen #161",
+      "username": "dev_expert_161",
+      "email": "expert161@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-161",
+      "avgScore": 85,
+      "interviewCount": 27,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-162",
+      "name": "Dmitry Ivanov #162",
+      "username": "dev_expert_162",
+      "email": "expert162@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-162",
+      "avgScore": 93,
+      "interviewCount": 11,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-163",
+      "name": "Priya Sharma #163",
+      "username": "dev_expert_163",
+      "email": "expert163@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-163",
+      "avgScore": 76,
+      "interviewCount": 40,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-164",
+      "name": "Jordan Smith #164",
+      "username": "dev_expert_164",
+      "email": "expert164@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-164",
+      "avgScore": 78,
+      "interviewCount": 31,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-165",
+      "name": "Alex Rivera #165",
+      "username": "dev_expert_165",
+      "email": "expert165@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-165",
+      "avgScore": 88,
+      "interviewCount": 40,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-166",
+      "name": "Sarah Chen #166",
+      "username": "dev_expert_166",
+      "email": "expert166@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-166",
+      "avgScore": 82,
+      "interviewCount": 23,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-167",
+      "name": "Dmitry Ivanov #167",
+      "username": "dev_expert_167",
+      "email": "expert167@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-167",
+      "avgScore": 89,
+      "interviewCount": 16,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-168",
+      "name": "Priya Sharma #168",
+      "username": "dev_expert_168",
+      "email": "expert168@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-168",
+      "avgScore": 77,
+      "interviewCount": 49,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-169",
+      "name": "Jordan Smith #169",
+      "username": "dev_expert_169",
+      "email": "expert169@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-169",
+      "avgScore": 75,
+      "interviewCount": 33,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-170",
+      "name": "Alex Rivera #170",
+      "username": "dev_expert_170",
+      "email": "expert170@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-170",
+      "avgScore": 76,
+      "interviewCount": 35,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-171",
+      "name": "Sarah Chen #171",
+      "username": "dev_expert_171",
+      "email": "expert171@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-171",
+      "avgScore": 90,
+      "interviewCount": 46,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-172",
+      "name": "Dmitry Ivanov #172",
+      "username": "dev_expert_172",
+      "email": "expert172@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-172",
+      "avgScore": 83,
+      "interviewCount": 42,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-173",
+      "name": "Priya Sharma #173",
+      "username": "dev_expert_173",
+      "email": "expert173@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-173",
+      "avgScore": 85,
+      "interviewCount": 29,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-174",
+      "name": "Jordan Smith #174",
+      "username": "dev_expert_174",
+      "email": "expert174@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-174",
+      "avgScore": 85,
+      "interviewCount": 36,
+      "createdAt": "2026-02-21T18:47:58.435Z"
+    },
+    {
+      "id": "u-seed-175",
+      "name": "Alex Rivera #175",
+      "username": "dev_expert_175",
+      "email": "expert175@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-175",
+      "avgScore": 88,
+      "interviewCount": 38,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-176",
+      "name": "Sarah Chen #176",
+      "username": "dev_expert_176",
+      "email": "expert176@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-176",
+      "avgScore": 84,
+      "interviewCount": 16,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-177",
+      "name": "Dmitry Ivanov #177",
+      "username": "dev_expert_177",
+      "email": "expert177@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-177",
+      "avgScore": 81,
+      "interviewCount": 24,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-178",
+      "name": "Priya Sharma #178",
+      "username": "dev_expert_178",
+      "email": "expert178@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-178",
+      "avgScore": 86,
+      "interviewCount": 15,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-179",
+      "name": "Jordan Smith #179",
+      "username": "dev_expert_179",
+      "email": "expert179@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-179",
+      "avgScore": 77,
+      "interviewCount": 15,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-180",
+      "name": "Alex Rivera #180",
+      "username": "dev_expert_180",
+      "email": "expert180@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-180",
+      "avgScore": 90,
+      "interviewCount": 10,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-181",
+      "name": "Sarah Chen #181",
+      "username": "dev_expert_181",
+      "email": "expert181@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-181",
+      "avgScore": 85,
+      "interviewCount": 37,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-182",
+      "name": "Dmitry Ivanov #182",
+      "username": "dev_expert_182",
+      "email": "expert182@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-182",
+      "avgScore": 75,
+      "interviewCount": 11,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-183",
+      "name": "Priya Sharma #183",
+      "username": "dev_expert_183",
+      "email": "expert183@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-183",
+      "avgScore": 94,
+      "interviewCount": 38,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-184",
+      "name": "Jordan Smith #184",
+      "username": "dev_expert_184",
+      "email": "expert184@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-184",
+      "avgScore": 79,
+      "interviewCount": 37,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-185",
+      "name": "Alex Rivera #185",
+      "username": "dev_expert_185",
+      "email": "expert185@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-185",
+      "avgScore": 82,
+      "interviewCount": 40,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-186",
+      "name": "Sarah Chen #186",
+      "username": "dev_expert_186",
+      "email": "expert186@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-186",
+      "avgScore": 94,
+      "interviewCount": 32,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-187",
+      "name": "Dmitry Ivanov #187",
+      "username": "dev_expert_187",
+      "email": "expert187@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-187",
+      "avgScore": 82,
+      "interviewCount": 19,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-188",
+      "name": "Priya Sharma #188",
+      "username": "dev_expert_188",
+      "email": "expert188@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-188",
+      "avgScore": 87,
+      "interviewCount": 13,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-189",
+      "name": "Jordan Smith #189",
+      "username": "dev_expert_189",
+      "email": "expert189@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django",
+        "Java"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-189",
+      "avgScore": 75,
+      "interviewCount": 47,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-190",
+      "name": "Alex Rivera #190",
+      "username": "dev_expert_190",
+      "email": "expert190@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-190",
+      "avgScore": 88,
+      "interviewCount": 39,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-191",
+      "name": "Sarah Chen #191",
+      "username": "dev_expert_191",
+      "email": "expert191@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-191",
+      "avgScore": 77,
+      "interviewCount": 12,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-192",
+      "name": "Dmitry Ivanov #192",
+      "username": "dev_expert_192",
+      "email": "expert192@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-192",
+      "avgScore": 89,
+      "interviewCount": 30,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-193",
+      "name": "Priya Sharma #193",
+      "username": "dev_expert_193",
+      "email": "expert193@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-193",
+      "avgScore": 92,
+      "interviewCount": 49,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-194",
+      "name": "Jordan Smith #194",
+      "username": "dev_expert_194",
+      "email": "expert194@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-194",
+      "avgScore": 77,
+      "interviewCount": 41,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-195",
+      "name": "Alex Rivera #195",
+      "username": "dev_expert_195",
+      "email": "expert195@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "mid",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-195",
+      "avgScore": 91,
+      "interviewCount": 13,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-196",
+      "name": "Sarah Chen #196",
+      "username": "dev_expert_196",
+      "email": "expert196@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-196",
+      "avgScore": 81,
+      "interviewCount": 39,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-197",
+      "name": "Dmitry Ivanov #197",
+      "username": "dev_expert_197",
+      "email": "expert197@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-197",
+      "avgScore": 76,
+      "interviewCount": 27,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-198",
+      "name": "Priya Sharma #198",
+      "username": "dev_expert_198",
+      "email": "expert198@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Django"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-198",
+      "avgScore": 79,
+      "interviewCount": 35,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-199",
+      "name": "Jordan Smith #199",
+      "username": "dev_expert_199",
+      "email": "expert199@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Python"
+      ],
+      "experienceLevel": "junior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-199",
+      "avgScore": 90,
+      "interviewCount": 20,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    },
+    {
+      "id": "u-seed-200",
+      "name": "Alex Rivera #200",
+      "username": "dev_expert_200",
+      "email": "expert200@portfolioai.dev",
+      "techStack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "experienceLevel": "senior",
+      "avatar": "https://i.pravatar.cc/150?u=u-seed-200",
+      "avgScore": 84,
+      "interviewCount": 14,
+      "createdAt": "2026-02-21T18:47:58.436Z"
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+    "companies": [
+        {
+            "name": "Google",
+            "difficulty": "hard",
+            "rounds": [
+                "Phone Screen",
+                "Technical (2x)",
+                "System Design",
+                "Behavioral"
+            ],
+            "commonTopics": [
+                "Trees",
+                "Graphs",
+                "Dynamic Programming",
+                "System Design",
+                "Concurrency"
+            ],
+            "salaryRange": {
+                "min": 2500000,
+                "max": 6000000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Practice LeetCode medium/hard",
+                "Focus on time complexity analysis",
+                "Prepare STAR stories"
+            ],
+            "industry": "Tech"
+        },
+        {
+            "name": "Microsoft",
+            "difficulty": "hard",
+            "rounds": [
+                "Online Assessment",
+                "Technical (2x)",
+                "System Design",
+                "Hiring Manager"
+            ],
+            "commonTopics": [
+                "Arrays",
+                "Trees",
+                "System Design",
+                "OOP",
+                "Cloud Architecture"
+            ],
+            "salaryRange": {
+                "min": 2200000,
+                "max": 5000000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Strong DSA fundamentals",
+                "Azure knowledge is a plus",
+                "Be clear about thought process"
+            ],
+            "industry": "Tech"
+        },
+        {
+            "name": "Amazon",
+            "difficulty": "hard",
+            "rounds": [
+                "Online Assessment",
+                "Technical (2x)",
+                "System Design",
+                "Bar Raiser"
+            ],
+            "commonTopics": [
+                "Arrays",
+                "Trees",
+                "System Design",
+                "Leadership Principles",
+                "Scalability"
+            ],
+            "salaryRange": {
+                "min": 2000000,
+                "max": 5500000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Master Leadership Principles",
+                "Think about scale from day one",
+                "Practice behavioral questions"
+            ],
+            "industry": "Tech"
+        },
+        {
+            "name": "Meta",
+            "difficulty": "brutal",
+            "rounds": [
+                "Phone Screen",
+                "Coding (2x)",
+                "System Design",
+                "Behavioral"
+            ],
+            "commonTopics": [
+                "Graphs",
+                "Dynamic Programming",
+                "System Design",
+                "Product Sense",
+                "Data Structures"
+            ],
+            "salaryRange": {
+                "min": 3000000,
+                "max": 7000000,
+                "currency": "INR"
+            },
+            "tips": [
+                "LeetCode hard is common",
+                "45-min coding rounds are fast",
+                "System design is critical for senior"
+            ],
+            "industry": "Tech"
+        },
+        {
+            "name": "Apple",
+            "difficulty": "hard",
+            "rounds": [
+                "Phone Screen",
+                "Technical (3x)",
+                "Design Review",
+                "Team Match"
+            ],
+            "commonTopics": [
+                "OS Concepts",
+                "Data Structures",
+                "System Design",
+                "Swift/Objective-C",
+                "Architecture"
+            ],
+            "salaryRange": {
+                "min": 2500000,
+                "max": 5500000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Know your domain deeply",
+                "Past projects matter a lot",
+                "Ask thoughtful questions"
+            ],
+            "industry": "Tech"
+        },
+        {
+            "name": "Flipkart",
+            "difficulty": "medium",
+            "rounds": [
+                "Online Test",
+                "Machine Coding",
+                "Technical",
+                "System Design",
+                "HR"
+            ],
+            "commonTopics": [
+                "DSA",
+                "System Design",
+                "Machine Coding",
+                "Java",
+                "Microservices"
+            ],
+            "salaryRange": {
+                "min": 1800000,
+                "max": 4000000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Machine coding round is unique",
+                "Practice timed implementations",
+                "Focus on clean code"
+            ],
+            "industry": "E-commerce"
+        },
+        {
+            "name": "Razorpay",
+            "difficulty": "medium",
+            "rounds": [
+                "Online Assessment",
+                "Technical",
+                "System Design",
+                "Culture Fit"
+            ],
+            "commonTopics": [
+                "Payments",
+                "APIs",
+                "System Design",
+                "Go",
+                "Distributed Systems"
+            ],
+            "salaryRange": {
+                "min": 1500000,
+                "max": 3500000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Understand payment flows",
+                "Focus on reliability",
+                "Show passion for fintech"
+            ],
+            "industry": "Fintech"
+        },
+        {
+            "name": "Swiggy",
+            "difficulty": "medium",
+            "rounds": [
+                "Online Test",
+                "DSA Round",
+                "System Design",
+                "Hiring Manager"
+            ],
+            "commonTopics": [
+                "DSA",
+                "System Design",
+                "Microservices",
+                "Java/Kotlin",
+                "Real-time Systems"
+            ],
+            "salaryRange": {
+                "min": 1400000,
+                "max": 3200000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Think about scale (millions of orders)",
+                "Real-time tracking systems",
+                "Location-based services"
+            ],
+            "industry": "Food Tech"
+        },
+        {
+            "name": "Zerodha",
+            "difficulty": "medium",
+            "rounds": [
+                "Assignment",
+                "Technical Discussion",
+                "System Design",
+                "Founder Round"
+            ],
+            "commonTopics": [
+                "Go",
+                "Distributed Systems",
+                "Low Latency",
+                "Trading Systems",
+                "Data Pipelines"
+            ],
+            "salaryRange": {
+                "min": 1600000,
+                "max": 3500000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Open source contributions matter",
+                "Low latency focus",
+                "Zerodha uses Go heavily"
+            ],
+            "industry": "Fintech"
+        },
+        {
+            "name": "Atlassian",
+            "difficulty": "hard",
+            "rounds": [
+                "Phone Screen",
+                "Coding",
+                "System Design",
+                "Values Interview",
+                "Hiring Manager"
+            ],
+            "commonTopics": [
+                "DSA",
+                "System Design",
+                "Collaboration Tools",
+                "Java",
+                "Cloud"
+            ],
+            "salaryRange": {
+                "min": 2200000,
+                "max": 4800000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Company values are critical",
+                "Think about team collaboration",
+                "SaaS product experience helps"
+            ],
+            "industry": "Tech"
+        },
+        {
+            "name": "Uber",
+            "difficulty": "hard",
+            "rounds": [
+                "Phone Screen",
+                "Coding (2x)",
+                "System Design",
+                "Behavioral"
+            ],
+            "commonTopics": [
+                "Graphs",
+                "Real-time Systems",
+                "Distributed Systems",
+                "Java",
+                "Microservices"
+            ],
+            "salaryRange": {
+                "min": 2000000,
+                "max": 5000000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Think about geo-spatial problems",
+                "Real-time matching algorithms",
+                "Scale to millions of rides"
+            ],
+            "industry": "Mobility"
+        },
+        {
+            "name": "Stripe",
+            "difficulty": "brutal",
+            "rounds": [
+                "Coding",
+                "System Design",
+                "Integration Design",
+                "Team Interviews"
+            ],
+            "commonTopics": [
+                "APIs",
+                "Payments",
+                "Distributed Systems",
+                "Ruby",
+                "System Design"
+            ],
+            "salaryRange": {
+                "min": 3000000,
+                "max": 6500000,
+                "currency": "INR"
+            },
+            "tips": [
+                "API design is critical",
+                "Financial systems reliability",
+                "Clean, production-quality code"
+            ],
+            "industry": "Fintech"
+        },
+        {
+            "name": "Infosys",
+            "difficulty": "easy",
+            "rounds": [
+                "Aptitude Test",
+                "Technical",
+                "HR"
+            ],
+            "commonTopics": [
+                "Java",
+                "SQL",
+                "OOP",
+                "Basic DSA",
+                "Communication"
+            ],
+            "salaryRange": {
+                "min": 350000,
+                "max": 700000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Focus on fundamentals",
+                "Communication skills matter",
+                "Be prepared for aptitude"
+            ],
+            "industry": "IT Services"
+        },
+        {
+            "name": "TCS",
+            "difficulty": "easy",
+            "rounds": [
+                "Aptitude Test",
+                "Technical",
+                "HR"
+            ],
+            "commonTopics": [
+                "Java",
+                "SQL",
+                "Basic Programming",
+                "Communication",
+                "Aptitude"
+            ],
+            "salaryRange": {
+                "min": 350000,
+                "max": 650000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Strong fundamentals",
+                "Good communication",
+                "Willingness to learn"
+            ],
+            "industry": "IT Services"
+        },
+        {
+            "name": "Wipro",
+            "difficulty": "easy",
+            "rounds": [
+                "Aptitude",
+                "Technical",
+                "HR"
+            ],
+            "commonTopics": [
+                "Java",
+                "SQL",
+                "OOP",
+                "Web Basics",
+                "Communication"
+            ],
+            "salaryRange": {
+                "min": 350000,
+                "max": 600000,
+                "currency": "INR"
+            },
+            "tips": [
+                "Basic programming knowledge",
+                "Good academic record",
+                "Aptitude preparation"
+            ],
+            "industry": "IT Services"
+        }
+    ]
+}

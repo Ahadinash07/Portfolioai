@@ -1,0 +1,52 @@
+{
+    "testimonials": [
+        {
+            "id": "t1",
+            "name": "Sarah Chen",
+            "role": "Frontend Architect",
+            "company": "DesignCo",
+            "quote": "The resume parsing is actually scary good. It caught my weirdest tech stack details and pre-filled my portfolio in seconds.",
+            "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop"
+        },
+        {
+            "id": "t2",
+            "name": "Marcus Rodriguez",
+            "role": "Full Stack Dev",
+            "company": "StartupX",
+            "quote": "Free forever? This is insane. The GitHub import alone saved me hours of work on my portfolio.",
+            "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop"
+        },
+        {
+            "id": "t3",
+            "name": "Emily Watson",
+            "role": "Backend Engineer",
+            "company": "BigTech",
+            "quote": "The interview prep topics suggested by the AI based on my resume were exactly what my real interviewer asked. Life saver.",
+            "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop"
+        },
+        {
+            "id": "t4",
+            "name": "Vikram Singh",
+            "role": "Senior Engineer",
+            "company": "ConsultancyPro",
+            "quote": "Dynamic, clean, and fast. The JSON-driven architecture makes everything feel incredibly responsive.",
+            "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop"
+        },
+        {
+            "id": "t5",
+            "name": "Alice Johnson",
+            "role": "Software Engineer",
+            "company": "TechInnovate",
+            "quote": "I love how the community can contribute questions. It's a true collaborative platform.",
+            "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop"
+        },
+        {
+            "id": "t6",
+            "name": "David Miller",
+            "role": "Lead Architect",
+            "company": "CloudNet",
+            "quote": "The AI advisor's market readiness score is surprisingly accurate. It helped me focus on the right skills.",
+            "avatar": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=100&h=100&fit=crop"
+        }
+    ]
+}

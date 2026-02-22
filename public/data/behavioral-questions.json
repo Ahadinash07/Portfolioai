@@ -1,0 +1,1051 @@
+{
+    "questions": [
+        {
+            "id": "b1",
+            "category": "Leadership",
+            "company": "Amazon",
+            "difficulty": "senior",
+            "question": "Tell me about a time you led a team through a crisis",
+            "leadershipPrinciple": "Deliver Results",
+            "starGuide": {
+                "situation": "Set context — team size, project, stakes, timeline pressure",
+                "task": "Your specific responsibility in this scenario",
+                "action": "Exactly what YOU did — use 'I', not 'we', be specific with steps",
+                "result": "Quantifiable outcome — %, time saved, revenue, user impact"
+            },
+            "goodAnswerKeywords": [
+                "led",
+                "implemented",
+                "reduced",
+                "improved",
+                "delegated"
+            ],
+            "redFlagKeywords": [
+                "we always",
+                "usually",
+                "they told me"
+            ],
+            "followUpQuestions": [
+                "What would you do differently?",
+                "How did the team react?"
+            ],
+            "tips": "Amazon LOVES metrics. End with a specific number always.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b2",
+            "category": "Leadership",
+            "company": "Amazon",
+            "difficulty": "senior",
+            "question": "Describe a time when you had to make a decision without complete information",
+            "leadershipPrinciple": "Bias for Action",
+            "starGuide": {
+                "situation": "Describe the ambiguity and why a fast decision was needed",
+                "task": "What decision was needed and why it fell on you",
+                "action": "How you gathered enough info quickly and made the call",
+                "result": "Outcome of the decision and what you learned"
+            },
+            "goodAnswerKeywords": [
+                "analyzed",
+                "decided",
+                "hypothesis",
+                "trade-off",
+                "mitigated"
+            ],
+            "redFlagKeywords": [
+                "waited",
+                "asked my manager",
+                "wasn't sure"
+            ],
+            "followUpQuestions": [
+                "How did you mitigate the risk?",
+                "Would you make the same decision today?"
+            ],
+            "tips": "Show you're comfortable with ambiguity. Highlight your framework for fast decisions.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b3",
+            "category": "Leadership",
+            "company": "Google",
+            "difficulty": "senior",
+            "question": "Tell me about a time you mentored someone and helped them grow",
+            "leadershipPrinciple": "Develop the Best",
+            "starGuide": {
+                "situation": "Who were you mentoring and what was their situation",
+                "task": "What growth goal did you set together",
+                "action": "Specific mentoring steps — meetings, tasks, feedback loops",
+                "result": "How the person grew — promotion, skill improvement, independence"
+            },
+            "goodAnswerKeywords": [
+                "coached",
+                "pair-programmed",
+                "feedback",
+                "growth",
+                "promoted"
+            ],
+            "redFlagKeywords": [
+                "told them what to do",
+                "they figured it out themselves"
+            ],
+            "followUpQuestions": [
+                "How did you measure their progress?",
+                "What was the hardest part?"
+            ],
+            "tips": "Show empathy and structured approach to mentoring.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b4",
+            "category": "Leadership",
+            "company": "Microsoft",
+            "difficulty": "lead",
+            "question": "Tell me about a time you had to drive organizational change",
+            "leadershipPrinciple": "Growth Mindset",
+            "starGuide": {
+                "situation": "What change was needed and why the org was resistant",
+                "task": "Your role in driving this change",
+                "action": "Steps you took to get buy-in and implement",
+                "result": "Impact of the change and adoption rate"
+            },
+            "goodAnswerKeywords": [
+                "stakeholder",
+                "buy-in",
+                "pilot",
+                "metrics",
+                "adoption"
+            ],
+            "redFlagKeywords": [
+                "forced",
+                "mandated",
+                "ignored pushback"
+            ],
+            "followUpQuestions": [
+                "How did you handle resistance?",
+                "What metrics showed success?"
+            ],
+            "tips": "Show you can influence without authority.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b5",
+            "category": "Leadership",
+            "company": "Amazon",
+            "difficulty": "senior",
+            "question": "Describe a situation where you had to influence stakeholders without formal authority",
+            "leadershipPrinciple": "Earn Trust",
+            "starGuide": {
+                "situation": "Who needed convincing and what was at stake",
+                "task": "Why this was important and why formal authority wasn't available",
+                "action": "How you built your case — data, demos, relationships",
+                "result": "Did you get buy-in? What was the business impact?"
+            },
+            "goodAnswerKeywords": [
+                "data-driven",
+                "demo",
+                "prototype",
+                "aligned",
+                "compromise"
+            ],
+            "redFlagKeywords": [
+                "escalated",
+                "complained",
+                "gave up"
+            ],
+            "followUpQuestions": [
+                "What data did you use?",
+                "How long did it take?"
+            ],
+            "tips": "Use data and empathy to influence.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b6",
+            "category": "Leadership",
+            "company": "Meta",
+            "difficulty": "senior",
+            "question": "Tell me about a time you set ambitious goals for your team and how you achieved them",
+            "leadershipPrinciple": "Move Fast",
+            "starGuide": {
+                "situation": "What was the team's baseline and what ambitious target did you set",
+                "task": "Why this goal mattered and what resources you had",
+                "action": "How you broke down the goal, motivated the team, tracked progress",
+                "result": "Numbers — % improvement, launch date hit, metrics exceeded"
+            },
+            "goodAnswerKeywords": [
+                "OKR",
+                "sprint",
+                "milestone",
+                "exceeded",
+                "velocity"
+            ],
+            "redFlagKeywords": [
+                "we tried",
+                "almost",
+                "partly"
+            ],
+            "followUpQuestions": [
+                "How did you keep motivation high?",
+                "What trade-offs did you make?"
+            ],
+            "tips": "Quantify the ambition AND the result.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b7",
+            "category": "Leadership",
+            "company": "Apple",
+            "difficulty": "lead",
+            "question": "Describe a time you had to make a tough call that was unpopular but right for the product",
+            "leadershipPrinciple": "Think Different",
+            "starGuide": {
+                "situation": "What was the situation and why was a tough decision needed",
+                "task": "Your role in making this decision",
+                "action": "How you evaluated options and communicated the decision",
+                "result": "Long-term impact that validated the decision"
+            },
+            "goodAnswerKeywords": [
+                "conviction",
+                "data",
+                "long-term",
+                "trade-off",
+                "validated"
+            ],
+            "redFlagKeywords": [
+                "everyone hated it",
+                "I didn't care what they thought"
+            ],
+            "followUpQuestions": [
+                "How did you communicate the decision?",
+                "Were there any negative consequences?"
+            ],
+            "tips": "Show you have conviction backed by data, not ego.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b8",
+            "category": "Leadership",
+            "company": "Amazon",
+            "difficulty": "senior",
+            "question": "Tell me about a time you simplified a complex process",
+            "leadershipPrinciple": "Invent and Simplify",
+            "starGuide": {
+                "situation": "What was overly complex and causing pain",
+                "task": "Why simplification was your responsibility",
+                "action": "Steps to analyze, redesign, and implement the simpler process",
+                "result": "Time saved, error reduction, adoption improvement"
+            },
+            "goodAnswerKeywords": [
+                "streamlined",
+                "automated",
+                "eliminated",
+                "reduced steps",
+                "measured"
+            ],
+            "redFlagKeywords": [
+                "it was always like that",
+                "we just dealt with it"
+            ],
+            "followUpQuestions": [
+                "How did you decide what to cut?",
+                "Any drawbacks to the simplification?"
+            ],
+            "tips": "Show you can identify unnecessary complexity and have the courage to remove it.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b9",
+            "category": "Conflict",
+            "company": "Google",
+            "difficulty": "mid",
+            "question": "Describe a time you had a disagreement with a colleague about a technical decision",
+            "leadershipPrinciple": "Commit and Disagree",
+            "starGuide": {
+                "situation": "What was the technical disagreement about",
+                "task": "Why it was important to resolve and your stake in it",
+                "action": "How you approached the discussion — data, prototyping, compromise",
+                "result": "What was decided and how both parties felt about it"
+            },
+            "goodAnswerKeywords": [
+                "listened",
+                "prototype",
+                "benchmarked",
+                "compromised",
+                "learned"
+            ],
+            "redFlagKeywords": [
+                "I was right",
+                "they were wrong",
+                "I escalated"
+            ],
+            "followUpQuestions": [
+                "What did you learn from their perspective?",
+                "Would you approach it differently now?"
+            ],
+            "tips": "Show you can disagree respectfully and commit to the decision.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b10",
+            "category": "Conflict",
+            "company": "Amazon",
+            "difficulty": "mid",
+            "question": "Tell me about a time you received critical feedback and how you responded",
+            "leadershipPrinciple": "Learn and Be Curious",
+            "starGuide": {
+                "situation": "What feedback did you receive and from whom",
+                "task": "Why this feedback was significant",
+                "action": "How you processed it and what changes you made",
+                "result": "How you improved as a result"
+            },
+            "goodAnswerKeywords": [
+                "grateful",
+                "reflected",
+                "action plan",
+                "improved",
+                "sought more feedback"
+            ],
+            "redFlagKeywords": [
+                "unfair",
+                "they didn't understand",
+                "ignored it"
+            ],
+            "followUpQuestions": [
+                "Did you follow up with the person later?",
+                "What specific change did you make?"
+            ],
+            "tips": "Show growth mindset. The best answer shows you actively sought the feedback.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b11",
+            "category": "Conflict",
+            "company": "Microsoft",
+            "difficulty": "mid",
+            "question": "Describe a situation where priorities clashed between teams",
+            "leadershipPrinciple": "Collaboration",
+            "starGuide": {
+                "situation": "What teams were involved and what were the conflicting priorities",
+                "task": "Your role in resolving the conflict",
+                "action": "How you facilitated alignment — meetings, shared goals, compromise",
+                "result": "How both teams moved forward and what was the business impact"
+            },
+            "goodAnswerKeywords": [
+                "aligned",
+                "shared goal",
+                "compromise",
+                "facilitated",
+                "win-win"
+            ],
+            "redFlagKeywords": [
+                "our team won",
+                "they gave in",
+                "management decided"
+            ],
+            "followUpQuestions": [
+                "How did you keep both teams' trust?",
+                "What framework did you use?"
+            ],
+            "tips": "Show you can find win-win solutions, not just 'my team wins'.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b12",
+            "category": "Conflict",
+            "company": "Netflix",
+            "difficulty": "senior",
+            "question": "Tell me about a time you had to give difficult feedback to a peer or report",
+            "leadershipPrinciple": "Candor",
+            "starGuide": {
+                "situation": "Who needed feedback and what was the issue",
+                "task": "Why this feedback was necessary",
+                "action": "How you prepared and delivered the feedback — specific, kind, constructive",
+                "result": "How the person responded and what changed"
+            },
+            "goodAnswerKeywords": [
+                "specific",
+                "private",
+                "constructive",
+                "followed up",
+                "improved"
+            ],
+            "redFlagKeywords": [
+                "public",
+                "embarrassed",
+                "fired"
+            ],
+            "followUpQuestions": [
+                "How did you prepare for the conversation?",
+                "Did the relationship change?"
+            ],
+            "tips": "Show empathy and directness. Netflix values radical candor.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b13",
+            "category": "Conflict",
+            "company": "Google",
+            "difficulty": "mid",
+            "question": "Tell me about a time you worked with someone whose working style was very different from yours",
+            "leadershipPrinciple": "Collaboration",
+            "starGuide": {
+                "situation": "What were the style differences and how did they manifest",
+                "task": "Why you needed to work together effectively",
+                "action": "How you adapted and found common ground",
+                "result": "How the collaboration turned out"
+            },
+            "goodAnswerKeywords": [
+                "adapted",
+                "understood",
+                "strengths",
+                "complementary",
+                "productive"
+            ],
+            "redFlagKeywords": [
+                "annoying",
+                "my way is better",
+                "avoided them"
+            ],
+            "followUpQuestions": [
+                "What did you learn about yourself?",
+                "Would you choose to work with them again?"
+            ],
+            "tips": "Show adaptability and appreciation for diverse perspectives.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b14",
+            "category": "Achievement",
+            "company": "Amazon",
+            "difficulty": "mid",
+            "question": "Tell me about your most impactful project and the results you drove",
+            "leadershipPrinciple": "Deliver Results",
+            "starGuide": {
+                "situation": "What was the project and its business context",
+                "task": "Your specific role and what you were measured against",
+                "action": "Key technical and leadership actions YOU took",
+                "result": "Quantifiable results — revenue, users, performance, cost savings"
+            },
+            "goodAnswerKeywords": [
+                "drove",
+                "shipped",
+                "increased",
+                "reduced cost",
+                "measurable"
+            ],
+            "redFlagKeywords": [
+                "the team did",
+                "it was a group effort",
+                "I helped"
+            ],
+            "followUpQuestions": [
+                "What was the biggest technical challenge?",
+                "How did you measure success?"
+            ],
+            "tips": "Own the impact. Use 'I' not 'we'. Quantify everything.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b15",
+            "category": "Achievement",
+            "company": "Stripe",
+            "difficulty": "senior",
+            "question": "Describe a time you significantly improved a system's performance or reliability",
+            "leadershipPrinciple": "Technical Excellence",
+            "starGuide": {
+                "situation": "What system was underperforming and what were the symptoms",
+                "task": "Your responsibility in fixing it",
+                "action": "Diagnosis steps + technical fixes implemented",
+                "result": "Before/after metrics — latency, uptime, throughput"
+            },
+            "goodAnswerKeywords": [
+                "profiled",
+                "optimized",
+                "reduced latency",
+                "99.9%",
+                "monitoring"
+            ],
+            "redFlagKeywords": [
+                "it just worked",
+                "I restarted the server"
+            ],
+            "followUpQuestions": [
+                "How did you identify the root cause?",
+                "What monitoring did you add?"
+            ],
+            "tips": "Be deeply technical. Show systematic debugging approach.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b16",
+            "category": "Achievement",
+            "company": "Meta",
+            "difficulty": "mid",
+            "question": "Tell me about a feature you shipped that you're most proud of",
+            "leadershipPrinciple": "Build for Impact",
+            "starGuide": {
+                "situation": "What product/feature and why it was needed",
+                "task": "Your role in the feature lifecycle",
+                "action": "Design, build, test, ship — what YOU did at each stage",
+                "result": "User adoption, engagement metrics, business impact"
+            },
+            "goodAnswerKeywords": [
+                "shipped",
+                "user research",
+                "A/B tested",
+                "adoption rate",
+                "iterated"
+            ],
+            "redFlagKeywords": [
+                "product told me to",
+                "just implemented the spec"
+            ],
+            "followUpQuestions": [
+                "How did you decide what to build?",
+                "What would you change?"
+            ],
+            "tips": "Show product thinking, not just engineering.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b17",
+            "category": "Failure",
+            "company": "Amazon",
+            "difficulty": "senior",
+            "question": "Tell me about a time you failed and what you learned from it",
+            "leadershipPrinciple": "Learn and Be Curious",
+            "starGuide": {
+                "situation": "What was the failure — be honest and specific",
+                "task": "What were you trying to achieve",
+                "action": "What went wrong and how you handled the aftermath",
+                "result": "What you learned and how you applied it going forward"
+            },
+            "goodAnswerKeywords": [
+                "owned",
+                "post-mortem",
+                "learned",
+                "changed approach",
+                "prevented"
+            ],
+            "redFlagKeywords": [
+                "wasn't my fault",
+                "others caused it",
+                "bad luck"
+            ],
+            "followUpQuestions": [
+                "What would you do differently?",
+                "How did you share the learning?"
+            ],
+            "tips": "Own it completely. The learning is more important than the failure.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b18",
+            "category": "Failure",
+            "company": "Google",
+            "difficulty": "mid",
+            "question": "Describe a project that didn't go as planned and how you course-corrected",
+            "leadershipPrinciple": "Resilience",
+            "starGuide": {
+                "situation": "What went wrong and when did you realize it",
+                "task": "What needed to change to get back on track",
+                "action": "How you assessed the situation and pivoted",
+                "result": "Final outcome and prevention measures"
+            },
+            "goodAnswerKeywords": [
+                "pivot",
+                "reassessed",
+                "communicate",
+                "adjusted timeline",
+                "delivered"
+            ],
+            "redFlagKeywords": [
+                "blame",
+                "quit",
+                "gave up",
+                "wasn't told"
+            ],
+            "followUpQuestions": [
+                "When did you first realize things were off track?",
+                "How did you communicate the change?"
+            ],
+            "tips": "Show adaptability and transparent communication.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b19",
+            "category": "Failure",
+            "company": "Amazon",
+            "difficulty": "senior",
+            "question": "Tell me about a time your team missed a deadline. How did you handle it?",
+            "leadershipPrinciple": "Deliver Results",
+            "starGuide": {
+                "situation": "What was the deadline and why was it missed",
+                "task": "Your responsibility in the situation",
+                "action": "How you communicated, reprioritized, and recovered",
+                "result": "How you eventually delivered and what you changed"
+            },
+            "goodAnswerKeywords": [
+                "transparent",
+                "reprioritized",
+                "communicated early",
+                "recovered",
+                "prevention"
+            ],
+            "redFlagKeywords": [
+                "hid it",
+                "blamed team",
+                "bad estimate wasn't my fault"
+            ],
+            "followUpQuestions": [
+                "How early did you raise the flag?",
+                "What did you change about your estimation process?"
+            ],
+            "tips": "Show proactive communication and accountability.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b20",
+            "category": "Teamwork",
+            "company": "Microsoft",
+            "difficulty": "mid",
+            "question": "Describe a time you collaborated across teams to deliver a project",
+            "leadershipPrinciple": "Collaboration",
+            "starGuide": {
+                "situation": "What project required cross-team collaboration",
+                "task": "Your role in coordinating across teams",
+                "action": "How you aligned goals, communicated, and resolved blockers",
+                "result": "Project outcome and relationship built"
+            },
+            "goodAnswerKeywords": [
+                "aligned",
+                "sync meetings",
+                "shared roadmap",
+                "unblocked",
+                "shipped together"
+            ],
+            "redFlagKeywords": [
+                "they didn't cooperate",
+                "worked in silos",
+                "escalated to management"
+            ],
+            "followUpQuestions": [
+                "What was the biggest challenge in cross-team work?",
+                "How did you build trust?"
+            ],
+            "tips": "Show you can break down silos and build bridges.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b21",
+            "category": "Teamwork",
+            "company": "Google",
+            "difficulty": "mid",
+            "question": "Tell me about a time you helped a struggling teammate succeed",
+            "leadershipPrinciple": "Develop the Best",
+            "starGuide": {
+                "situation": "Who was struggling and what were the symptoms",
+                "task": "Why you decided to help and what your goal was",
+                "action": "Specific support — pairing, resources, encouragement, reduced scope",
+                "result": "How the teammate improved and the team benefited"
+            },
+            "goodAnswerKeywords": [
+                "pair-programmed",
+                "empathy",
+                "small wins",
+                "confidence",
+                "grew"
+            ],
+            "redFlagKeywords": [
+                "did their work for them",
+                "reported them",
+                "ignored it"
+            ],
+            "followUpQuestions": [
+                "How did you identify they were struggling?",
+                "What was the hardest part?"
+            ],
+            "tips": "Show genuine care for people, not just getting work done.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b22",
+            "category": "Teamwork",
+            "company": "Flipkart",
+            "difficulty": "mid",
+            "question": "Describe a time you onboarded a new team member quickly and effectively",
+            "leadershipPrinciple": "People First",
+            "starGuide": {
+                "situation": "Who was joining and what was the team context",
+                "task": "Your role in their onboarding",
+                "action": "Onboarding plan — docs, buddy system, tasks, check-ins",
+                "result": "How quickly they became productive and their feedback"
+            },
+            "goodAnswerKeywords": [
+                "documentation",
+                "buddy",
+                "starter tasks",
+                "check-ins",
+                "productive in 2 weeks"
+            ],
+            "redFlagKeywords": [
+                "sink or swim",
+                "they'll figure it out",
+                "read the code"
+            ],
+            "followUpQuestions": [
+                "What would you add to the onboarding?",
+                "How do you measure successful onboarding?"
+            ],
+            "tips": "Show you invest in team growth, not just individual delivery.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b23",
+            "category": "Pressure",
+            "company": "Amazon",
+            "difficulty": "senior",
+            "question": "Tell me about a time you had to deliver under extreme time pressure",
+            "leadershipPrinciple": "Bias for Action",
+            "starGuide": {
+                "situation": "What was the deadline and why was it critical",
+                "task": "What needed to be delivered and the constraints",
+                "action": "How you prioritized, cut scope, and executed fast",
+                "result": "Did you deliver? What was the quality? What did you learn?"
+            },
+            "goodAnswerKeywords": [
+                "prioritized",
+                "MVP scope",
+                "shipped",
+                "communicated trade-offs",
+                "post-mortem"
+            ],
+            "redFlagKeywords": [
+                "worked 100 hours",
+                "burned out",
+                "quality suffered"
+            ],
+            "followUpQuestions": [
+                "What did you cut and why?",
+                "How did you manage quality under pressure?"
+            ],
+            "tips": "Show you can make smart trade-offs, not just work harder.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b24",
+            "category": "Pressure",
+            "company": "Razorpay",
+            "difficulty": "senior",
+            "question": "Describe a time you handled a production incident and resolved it quickly",
+            "leadershipPrinciple": "Operational Excellence",
+            "starGuide": {
+                "situation": "What was the incident, severity, and impact",
+                "task": "Your role in the incident response",
+                "action": "Debugging steps, communication, fix, and rollback plan",
+                "result": "Time to recovery, root cause, prevention measures"
+            },
+            "goodAnswerKeywords": [
+                "triaged",
+                "root cause",
+                "rollback",
+                "monitoring",
+                "post-mortem",
+                "SLA"
+            ],
+            "redFlagKeywords": [
+                "panicked",
+                "didn't know what to do",
+                "someone else fixed it"
+            ],
+            "followUpQuestions": [
+                "How did you communicate during the incident?",
+                "What monitoring did you add after?"
+            ],
+            "tips": "Show calm under pressure and systematic debugging.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b25",
+            "category": "Innovation",
+            "company": "Apple",
+            "difficulty": "senior",
+            "question": "Tell me about a time you came up with an innovative solution to a technical problem",
+            "leadershipPrinciple": "Think Different",
+            "starGuide": {
+                "situation": "What was the problem and why existing approaches didn't work",
+                "task": "Why innovation was needed vs incremental improvement",
+                "action": "Your creative process — research, prototyping, validation",
+                "result": "Impact of the innovation — metrics, patents, adoption"
+            },
+            "goodAnswerKeywords": [
+                "research",
+                "prototype",
+                "novel",
+                "validated",
+                "adopted",
+                "patent"
+            ],
+            "redFlagKeywords": [
+                "copy-pasted",
+                "used a library",
+                "standard approach"
+            ],
+            "followUpQuestions": [
+                "How did you validate the idea?",
+                "What inspired the approach?"
+            ],
+            "tips": "Show genuine creativity, not just using someone else's solution.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b26",
+            "category": "Innovation",
+            "company": "Google",
+            "difficulty": "senior",
+            "question": "Describe a time you identified an opportunity for automation that saved significant time",
+            "leadershipPrinciple": "Efficiency",
+            "starGuide": {
+                "situation": "What manual process was consuming time",
+                "task": "Why you decided to automate it",
+                "action": "What you built and how you deployed it",
+                "result": "Hours saved per week/month, error reduction, adoption"
+            },
+            "goodAnswerKeywords": [
+                "scripted",
+                "automated",
+                "CI/CD",
+                "saved X hours",
+                "zero manual steps"
+            ],
+            "redFlagKeywords": [
+                "too busy to automate",
+                "we've always done it manually"
+            ],
+            "followUpQuestions": [
+                "How did you prioritize this over feature work?",
+                "How did you ensure reliability?"
+            ],
+            "tips": "Show you think about leverage — 1 hour of work saving 100 hours.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b27",
+            "category": "Failure",
+            "company": "Swiggy",
+            "difficulty": "mid",
+            "question": "Tell me about a technical decision you made that you later regretted",
+            "leadershipPrinciple": "Learn and Be Curious",
+            "starGuide": {
+                "situation": "What decision was made and the context",
+                "task": "Why this seemed like the right call at the time",
+                "action": "When you realized the mistake and how you corrected course",
+                "result": "What you learned about decision-making"
+            },
+            "goodAnswerKeywords": [
+                "hindsight",
+                "trade-off analysis",
+                "migrated",
+                "documented",
+                "shared learning"
+            ],
+            "redFlagKeywords": [
+                "wasn't my decision",
+                "tech debt doesn't matter",
+                "we just lived with it"
+            ],
+            "followUpQuestions": [
+                "What information would have changed your decision?",
+                "How do you make better decisions now?"
+            ],
+            "tips": "Show intellectual humility and growth.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b28",
+            "category": "Teamwork",
+            "company": "Zomato",
+            "difficulty": "mid",
+            "question": "Describe a time you had to work with a remote or distributed team",
+            "leadershipPrinciple": "Collaboration",
+            "starGuide": {
+                "situation": "What was the team structure and timezone challenges",
+                "task": "What needed to be delivered across locations",
+                "action": "How you managed communication, tools, and async work",
+                "result": "Project outcome and team satisfaction"
+            },
+            "goodAnswerKeywords": [
+                "async",
+                "documentation",
+                "overlap hours",
+                "Slack channels",
+                "shipped on time"
+            ],
+            "redFlagKeywords": [
+                "timezone was too hard",
+                "we just sent emails",
+                "met every day for hours"
+            ],
+            "followUpQuestions": [
+                "What tools worked best?",
+                "What would you change about remote work?"
+            ],
+            "tips": "Show you're effective in async, distributed environments.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b29",
+            "category": "Pressure",
+            "company": "CRED",
+            "difficulty": "mid",
+            "question": "Tell me about a time you had to balance multiple competing priorities",
+            "leadershipPrinciple": "Ownership",
+            "starGuide": {
+                "situation": "What priorities were competing and why",
+                "task": "How you needed to balance them",
+                "action": "How you evaluated, prioritized, and communicated trade-offs",
+                "result": "What got done first and the overall outcome"
+            },
+            "goodAnswerKeywords": [
+                "prioritization framework",
+                "stakeholder alignment",
+                "trade-off",
+                "delivered most critical",
+                "communicated"
+            ],
+            "redFlagKeywords": [
+                "tried to do everything",
+                "worked weekends",
+                "dropped the ball"
+            ],
+            "followUpQuestions": [
+                "What framework do you use to prioritize?",
+                "Who did you involve in the decision?"
+            ],
+            "tips": "Show you can say no to lower-priority work.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        },
+        {
+            "id": "b30",
+            "category": "Achievement",
+            "company": "Groww",
+            "difficulty": "mid",
+            "question": "Tell me about a time you went beyond your job description to deliver value",
+            "leadershipPrinciple": "Ownership",
+            "starGuide": {
+                "situation": "What was the opportunity you identified outside your role",
+                "task": "Why you decided to take it on",
+                "action": "What you did — initiative, execution, stakeholder management",
+                "result": "Impact and recognition"
+            },
+            "goodAnswerKeywords": [
+                "initiative",
+                "identified gap",
+                "volunteered",
+                "shipped",
+                "recognized"
+            ],
+            "redFlagKeywords": [
+                "wasn't my job",
+                "nobody asked me",
+                "stepped on toes"
+            ],
+            "followUpQuestions": [
+                "How did your manager react?",
+                "Did it change your role?"
+            ],
+            "tips": "Show ownership mentality — you don't wait to be told.",
+            "idealWordCount": {
+                "min": 150,
+                "max": 250
+            }
+        }
+    ]
+}

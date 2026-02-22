@@ -1,0 +1,125 @@
+{
+  "questions": [
+    {
+      "id": "real-30s-2",
+      "techStack": "Html",
+      "question": "What is the purpose of the `alt` attribute on images?",
+      "correctAnswer": "The `alt` attribute provides alternative information for an image if a user cannot view it. The `alt` attribute should be used to describe any images except those which only serve a decorative purpose, in which case it should be left empty.",
+      "explanation": "Decorative images should have an empty `alt` attribute. Web crawlers use `alt` tags to understand image content, so they are considered important for Search Engine Optimization (SEO). Put the `.` at the end of `alt` tag to improve accessibility.",
+      "difficulty": "easy",
+      "type": "theoretical",
+      "tags": [
+        "html"
+      ]
+    },
+    {
+      "id": "real-30s-3",
+      "techStack": "Html",
+      "question": "What are `defer` and `async` attributes on a `<script>` tag?",
+      "correctAnswer": "If neither attribute is present, the script is downloaded and executed synchronously, and will halt parsing of the document until it has finished executing (default behavior). Scripts are downloaded and executed in the order\nthey are encountered.\n\nThe `defer` attribute downloads the script while the document is still parsing but waits until the document has finished parsing before executing it, equivalent to executing inside a `DOMContentLoaded` event listener. `defer` scripts will execute in order.\n\nThe `async` attribute downloads the script during parsing the document but will pause the parser to execute the script before it has fully finished parsing. `async` scripts will not necessarily execute in order.\n\nNote: both attributes must only be used if the script has a `src` attribute (i.e. not an inline script).\n\n```html\n<script src=\"myscript.js\"></script>\n<script src=\"myscript.js\" defer></script>\n<script src=\"myscript.js\" async></script>\n```",
+      "explanation": "Placing a `defer` script in the `<head>` allows the browser to download the script while the page is still parsing, and is therefore a better option than placing the script before the end of the body. If the scripts rely on each other, use `defer`. If the script is independent, use `async`. Use `defer` if the DOM must be ready and the contents are not placed within a `DOMContentLoaded` listener.",
+      "difficulty": "medium",
+      "type": "theoretical",
+      "tags": [
+        "html"
+      ]
+    },
+    {
+      "id": "real-30s-8",
+      "techStack": "Html",
+      "question": "What is the purpose of cache busting and how can you achieve it?",
+      "correctAnswer": "Browsers have a cache to temporarily store files on websites so they don't need to be re-downloaded again when switching between pages or reloading the same page. The server is set up to send headers that tell the browser to store the file for a given amount of time. This greatly increases website speed and preserves bandwidth.\n\nHowever, it can cause problems when the website has been changed by developers because the user's cache still references old files. This can either leave them with old functionality or break a website if the cached CSS and JavaScript files are referencing elements that no longer exist, have moved or have been renamed.\n\nCache busting is the process of forcing the browser to download the new files. This is done by naming the file something different to the old file.\n\nA common technique to force the browser to re-download the file is to append a query string to the end of the file.\n\n* `src=\"js/script.js\"` => `src=\"js/script.js?v=2\"`\n\nThe browser considers it a different file but prevents the need to change the file name.",
+      "explanation": "Detailed technical breakdown.",
+      "difficulty": "easy",
+      "type": "theoretical",
+      "tags": [
+        "html"
+      ]
+    },
+    {
+      "id": "real-30s-24",
+      "techStack": "Html",
+      "question": "What is the DOM?",
+      "correctAnswer": "The DOM (Document Object Model) is a cross-platform API that treats HTML and XML documents as a tree structure consisting of nodes. These nodes (such as elements and text nodes) are objects that can be programmatically manipulated and any visible changes made to them are reflected live in the document. In a browser, this API is available to JavaScript where DOM nodes can be manipulated to change their styles, contents, placement in the document, or interacted with through event listeners.",
+      "explanation": "The DOM was designed to be independent of any particular programming language, making the structural representation of the document available from a single, consistent API. The DOM is constructed progressively in the browser as a page loads, which is why scripts are often placed at the bottom of a page, in the `<head>` with a `defer` attribute, or inside a `DOMContentLoaded` event listener. Scripts that manipulate DOM nodes should be run after the DOM has been constructed to avoid errors. `document.getElementById()` and `document.querySelector()` are common functions for selecting DOM nodes. Setting the `innerHTML` property to a new value runs the string through the HTML parser, offering an easy way to append dynamic HTML content to a node.",
+      "difficulty": "medium",
+      "type": "theoretical",
+      "tags": [
+        "html",
+        "javascript"
+      ]
+    },
+    {
+      "id": "real-30s-43",
+      "techStack": "Html",
+      "question": "Can a web page contain multiple `<header>` elements? What about `<footer>` elements?",
+      "correctAnswer": "Yes to both. The W3 documents state that the tags represent the header(`<header>`) and footer(`<footer>`) areas of their nearest ancestor \"section\". So not only can the page `<body>` contain a header and a footer, but so can every `<article>` and `<section>` element.",
+      "explanation": "W3 recommends having as many as you want, but only 1 of each for each \"section\" of your page, i.e. body, section etc.",
+      "difficulty": "easy",
+      "type": "theoretical",
+      "tags": [
+        "html"
+      ]
+    },
+    {
+      "id": "real-30s-44",
+      "techStack": "Html",
+      "question": "Discuss the differences between an HTML specification and a browser’s implementation thereof.",
+      "correctAnswer": "HTML specifications such as `HTML5` define a set of rules that a document must adhere to in order to be “valid” according to that specification. In addition, a specification provides instructions on how a browser must interpret and render such a document.\n\nA browser is said to “support” a specification if it handles valid documents according to the rules of the specification. As of yet, no browser supports all aspects of the `HTML5` specification (although all of the major browser support most of it), and as a result, it is necessary for the developer to confirm whether the aspect they are making use of will be supported by all of the browsers on which they hope to display their content. This is why cross-browser support continues to be a headache for developers, despite the improved specificiations.",
+      "explanation": "`HTML5` defines some rules to follow for an invalid `HTML5` document (i.e., one that contains syntactical errors) However, invalid documents may contain anything, so it's impossible for the specification to handle all possibilities comprehensively. Thus, many decisions about how to handle malformed documents are left up to the browser.",
+      "difficulty": "medium",
+      "type": "theoretical",
+      "tags": [
+        "html"
+      ]
+    },
+    {
+      "id": "real-30s-46",
+      "techStack": "Html",
+      "question": "What are some differences that XHTML has compared to HTML?",
+      "correctAnswer": "Some of the key differences are:\n\n* An XHTML element must have an XHTML `<DOCTYPE>`\n* Attributes values must be enclosed in quotes\n* Attribute minimization is forbidden (e.g. one has to use `checked=\"checked\"` instead of `checked`)\n* Elements must always be properly nested\n* Elements must always be closed\n* Special characters must be escaped",
+      "explanation": "Any element can be self-closed Tags ands attributes are case-sensitive, usually lowercase",
+      "difficulty": "medium",
+      "type": "theoretical",
+      "tags": [
+        "html"
+      ]
+    },
+    {
+      "id": "real-30s-47",
+      "techStack": "Html",
+      "question": "Briefly describe the correct usage of the following HTML5 semantic elements: `<header>`, `<article>`,`<section>`, `<footer>`",
+      "correctAnswer": "* `<header>` is used to contain introductory and navigational information about a section of the page. This can include the section heading, the author’s name, time and date of publication, table of contents, or other navigational information.\n\n* `<article>` is meant to house a self-contained composition that can logically be independently recreated outside of the page without losing its meaning. Individual blog posts or news stories are good examples.\n\n* `<section>` is a flexible container for holding content that shares a common informational theme or purpose.\n\n* `<footer>` is used to hold information that should appear at the end of a section of content and contain additional information about the section. Author’s name, copyright information, and related links are typical examples of such content.",
+      "explanation": "Other semantic elements are `<form>` and `<table>`",
+      "difficulty": "easy",
+      "type": "theoretical",
+      "tags": [
+        "html"
+      ]
+    },
+    {
+      "id": "real-30s-48",
+      "techStack": "Html",
+      "question": "What is HTML5 Web Storage? Explain `localStorage` and `sessionStorage`.",
+      "correctAnswer": "With HTML5, web pages can store data locally within the user’s browser.\nThe data is stored in name/value pairs, and a web page can only access data stored by itself.\n\n**Differences between `localStorage` and `sessionStorage` regarding lifetime:**\n\n* Data stored through `localStorage` is permanent: it does not expire and remains stored on the user’s computer until a web app deletes it or the user asks the browser to delete it.\n* `sessionStorage` has the same lifetime as the top-level window or browser tab in which the data got stored. When the tab is permanently closed, any data stored through `sessionStorage` is deleted.\n\n**Differences between `localStorage` and `sessionStorage` regarding storage scope:**\nBoth forms of storage are scoped to the document origin so that documents with different origins will never share the stored objects.\n\n* `sessionStorage` is also scoped on a per-window basis. Two browser tabs with documents from the same origin have separate `sessionStorage` data.\n* Unlike in `localStorage`, the same scripts from the same origin can't access each other's `sessionStorage` when opened in different tabs.",
+      "explanation": "Earlier, this was done with cookies. The storage limit is far larger (at least 5MB) than with cookies and its faster. The data is never transferred to the server and can only be used if the client specifically asks for it.",
+      "difficulty": "hard",
+      "type": "theoretical",
+      "tags": [
+        "html"
+      ]
+    },
+    {
+      "id": "real-30s-84",
+      "techStack": "Html",
+      "question": "Where and why is the `rel=\"noopener\"` attribute used?",
+      "correctAnswer": "The `rel=\"noopener\"` is an attribute used in `<a>` elements (hyperlinks). It prevents pages from having a `window.opener` property, which would otherwise point to the page from where the link was opened and would allow the page opened from the hyperlink to manipulate the page where the hyperlink is.",
+      "explanation": "`rel=\"noopener\"` is applied to hyperlinks. `rel=\"noopener\"` prevents opened links from manipulating the source page.",
+      "difficulty": "medium",
+      "type": "theoretical",
+      "tags": [
+        "html"
+      ]
+    }
+  ]
+}
